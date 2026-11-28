@@ -19,7 +19,8 @@ public class MainActivity extends Activity {
     LinearLayout root;
     TextView status;
     static final int PICK=100;
-    static final String REPO = "https://github.com/Tools-pro-2027/AndroidApp";
+    static final String REPO=
+        "https://github.com/Tools-pro-2027/AndroidApp";
 
     int red=Color.rgb(220,0,25);
     int white=Color.WHITE;
@@ -33,8 +34,10 @@ public class MainActivity extends Activity {
         root.setOrientation(1);
         root.setPadding(20,20,20,35);
 
-        GradientDrawable bg=new GradientDrawable(GradientDrawable.Orientation.TL_BR,
-            new int[]{Color.rgb(5,3,8),Color.rgb(25,3,9), Color.rgb(4,3,7)});
+        GradientDrawable bg=new GradientDrawable(
+            GradientDrawable.Orientation.TL_BR,
+            new int[]{Color.rgb(5,3,8),Color.rgb(25,3,9),
+                      Color.rgb(4,3,7)});
         root.setBackground(bg);
 
         scroll.addView(root);
@@ -43,7 +46,8 @@ public class MainActivity extends Activity {
         header();
 
         HorrorFaceView face=new HorrorFaceView(this);
-        LinearLayout.LayoutParams fp= new LinearLayout.LayoutParams(-1,390);
+        LinearLayout.LayoutParams fp=
+            new LinearLayout.LayoutParams(-1,390);
         fp.setMargins(0,15,0,15);
         root.addView(face,fp);
 
@@ -51,23 +55,27 @@ public class MainActivity extends Activity {
         tagline.setGravity(Gravity.CENTER);
         root.addView(tagline);
 
-        TextView desc=text("DREAM • FEAR • SURVIVE",13,Color.LTGRAY);
+        TextView desc=text(
+            "DREAM • FEAR • SURVIVE",13,Color.LTGRAY);
         desc.setGravity(Gravity.CENTER);
         root.addView(desc);
 
-        addButton("▶   تشغيل الخلفية المرعبة",this::preview);
-        addButton("▣   مكتبة الخلفيات",v->library());
-        addButton("＋   استيراد ملف HORRORWALL",v->importFile());
-        addButton("↻   التحديثات الجديدة",v->checkUpdates());
-        addButton("⚙   الإعدادات",v->settings());
-        addButton("ⓘ   حول التطبيق",v->about());
+        // التعديل هنا: ضفنا v في الـ lambda
+        addButton("▶   تشغيل الخلفية المرعبة", this::preview);
+        addButton("▣   مكتبة الخلفيات", v->library());
+        addButton("＋   استيراد ملف HORRORWALL", v->importFile(v)); 
+        addButton("↻   التحديثات الجديدة", v->checkUpdates());
+        addButton("⚙   الإعدادات", v->settings());
+        addButton("ⓘ   حول التطبيق", v->about(v)); 
 
-        status=text("HORROR WALL  •  VERSION 1.0.0", 12,Color.LTGRAY);
+        status=text("HORROR WALL  •  VERSION 1.0.0",
+                    12,Color.LTGRAY);
         status.setGravity(Gravity.CENTER);
         status.setPadding(0,25,0,10);
         root.addView(status);
 
-        TextView footer=text("DEVELOPED BY ABDULLAH WAFA",14,red);
+        TextView footer=text(
+            "DEVELOPED BY ABDULLAH WAFA",14,red);
         footer.setGravity(Gravity.CENTER);
         root.addView(footer);
     }
@@ -105,17 +113,31 @@ public class MainActivity extends Activity {
         shape.setStroke(2,red);
         b.setBackground(shape);
 
-        LinearLayout.LayoutParams lp= new LinearLayout.LayoutParams(-1,62);
+        LinearLayout.LayoutParams lp=
+            new LinearLayout.LayoutParams(-1,62);
         lp.setMargins(0,9,0,9);
         root.addView(b,lp);
 
         b.setOnClickListener(click);
+
+        b.setOnTouchListener((v,e)->{
+            if(e.getAction()==MotionEvent.ACTION_DOWN)
+                v.animate().scaleX(.97f).scaleY(.97f)
+                 .setDuration(90).start();
+            if(e.getAction()==MotionEvent.ACTION_UP ||
+               e.getAction()==MotionEvent.ACTION_CANCEL)
+                v.animate().scaleX(1f).scaleY(1f)
+                 .setDuration(100).start();
+            return false;
+        });
     }
 
     void preview(View v) {
         try {
-            Intent i=new Intent(WallpaperManager.ACTION_CHANGE_LIVE_WALLPAPER);
-            i.putExtra(WallpaperManager.EXTRA_LIVE_WALLPAPER_COMPONENT,
+            Intent i=new Intent(
+                WallpaperManager.ACTION_CHANGE_LIVE_WALLPAPER);
+            i.putExtra(
+                WallpaperManager.EXTRA_LIVE_WALLPAPER_COMPONENT,
                 new ComponentName(this,HorrorWallpaperService.class));
             startActivity(i);
         } catch(Exception e) {
@@ -133,21 +155,51 @@ public class MainActivity extends Activity {
     @Override
     protected void onActivityResult(int r,int result,Intent data) {
         super.onActivityResult(r,result,data);
+
         if(r==PICK && result==RESULT_OK && data!=null) {
-            message("تم اختيار ملف. دعم تفسير HORRORWALL قيد التطوير.");
+            Uri uri=data.getData();
+            if(uri==null) return;
+
+            try {
+                InputStream in=getContentResolver()
+                    .openInputStream(uri);
+
+                File outFile=new File(
+                    getFilesDir(),"imported.horrorwall");
+
+                FileOutputStream out=
+                    new FileOutputStream(outFile);
+
+                byte[] buffer=new byte[8192];
+                int n;
+                while((n=in.read(buffer))!=-1)
+                    out.write(buffer,0,n);
+
+                in.close();
+                out.close();
+
+                message("تم حفظ الملف. دعم تفسير صيغة HORRORWALL قيد التطوير.");
+            } catch(Exception e) {
+                message("فشل استيراد الملف");
+            }
         }
     }
 
     void library() {
         new AlertDialog.Builder(this)
             .setTitle("مكتبة الخلفيات")
-            .setMessage("ستظهر هنا الخلفيات التي تستوردها.")
+            .setMessage("ستظهر هنا الخلفيات التي تستوردها وتضيفها إلى مكتبتك.")
             .setPositiveButton("حسنًا",null)
             .show();
     }
 
     void settings() {
-        String[] items={"معاينة الخلفية","معلومات إصدار التطبيق","فتح مستودع GitHub"};
+        String[] items={
+            "معاينة الخلفية",
+            "معلومات إصدار التطبيق",
+            "فتح مستودع GitHub"
+        };
+
         new AlertDialog.Builder(this)
             .setTitle("إعدادات HORROR WALL")
             .setItems(items,(d,n)->{
@@ -160,7 +212,13 @@ public class MainActivity extends Activity {
     void about(View v) {
         new AlertDialog.Builder(this)
             .setTitle("حول HORROR WALL")
-            .setMessage("HORROR WALL\nLive Wallpaper Engine\n\nVersion: 1.0.0\n\nDeveloper: Abdullah Wafa\n\nمشروع خلفيات رقمية متحركة.")
+            .setMessage(
+                "HORROR WALL\n"+
+                "Live Wallpaper Engine\n\n"+
+                "Version: 1.0.0\n\n"+
+                "Developer: Abdullah Wafa\n\n"+
+                "مشروع خلفيات رقمية متحركة ومرعبة.\n"+
+                "التحديثات والمزايا الجديدة ستُنشر عبر GitHub.")
             .setPositiveButton("إغلاق",null)
             .setNeutralButton("GitHub",(d,n)->open(REPO))
             .show();
@@ -170,13 +228,23 @@ public class MainActivity extends Activity {
         status.setText("جاري فحص التحديثات...");
         new Thread(()->{
             try {
-                URL url=new URL("https://api.github.com/repos/Tools-pro-2027/AndroidApp/releases/latest");
-                HttpURLConnection con=(HttpURLConnection)url.openConnection();
-                con.setRequestProperty("Accept","application/vnd.github+json");
-                BufferedReader reader=new BufferedReader(new InputStreamReader(con.getInputStream()));
+                URL url=new URL(
+                    "https://api.github.com/repos/Tools-pro-2027/AndroidApp/releases/latest");
+
+                HttpURLConnection con=
+                    (HttpURLConnection)url.openConnection();
+                con.setRequestProperty("Accept",
+                    "application/vnd.github+json");
+                con.setConnectTimeout(10000);
+                con.setReadTimeout(10000);
+
+                BufferedReader reader=new BufferedReader(
+                    new InputStreamReader(con.getInputStream()));
+
                 StringBuilder result=new StringBuilder();
                 String line;
-                while((line=reader.readLine())!=null) result.append(line);
+                while((line=reader.readLine())!=null)
+                    result.append(line);
                 reader.close();
 
                 JSONObject json=new JSONObject(result.toString());
@@ -184,22 +252,37 @@ public class MainActivity extends Activity {
 
                 runOnUiThread(()->{
                     status.setText("آخر إصدار: "+tag);
-                    message("تم العثور على إصدار: "+tag);
+                    new AlertDialog.Builder(this)
+                        .setTitle("تحديثات HORROR WALL")
+                        .setMessage("تم العثور على إصدار منشور: "+tag+
+                            "\nافتح صفحة الإصدار للحصول على ملف APK.")
+                        .setPositiveButton("فتح التحديثات",
+                            (d,n)->open(REPO+"/releases/latest"))
+                        .setNegativeButton("إغلاق",null)
+                        .show();
                 });
+
                 con.disconnect();
+
             } catch(Exception e) {
                 runOnUiThread(()->{
-                    status.setText("تعذر الاتصال");
-                    message("لا يوجد إصدار أو تعذر الاتصال.");
+                    status.setText("تعذر الاتصال بخادم التحديثات");
+                    message("لا يوجد إصدار منشور أو تعذر الاتصال. يمكنك مراجعة GitHub.");
                 });
             }
         }).start();
     }
 
     void open(String url) {
-        try { startActivity(new Intent(Intent.ACTION_VIEW,Uri.parse(url))); }
-        catch(Exception e) { message("تعذر فتح الرابط"); }
+        try {
+            startActivity(new Intent(
+                Intent.ACTION_VIEW,Uri.parse(url)));
+        } catch(Exception e) {
+            message("تعذر فتح الرابط");
+        }
     }
 
-    void message(String s) { Toast.makeText(this,s,Toast.LENGTH_LONG).show(); }
+    void message(String s) {
+        Toast.makeText(this,s,Toast.LENGTH_LONG).show();
+    }
 }
