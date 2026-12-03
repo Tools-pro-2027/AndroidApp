@@ -19,6 +19,17 @@ jobs:
         with:
           python-version: "3.11"
 
+      - name: Cache pip, Buildozer, and Android SDK/NDK
+        uses: actions/cache@v4
+        with:
+          path: |
+            ~/.cache/pip
+            ~/.buildozer
+            .buildozer
+          key: wafa-buildozer-sdk-v1-${{ runner.os }}-${{ hashFiles('buildozer.spec', '.github/workflows/build-wafa-apk.yml') }}
+          restore-keys: |
+            wafa-buildozer-sdk-v1-${{ runner.os }}-
+
       - name: Install build dependencies without --user conflict
         run: |
           sudo apt-get update
@@ -83,7 +94,6 @@ jobs:
             fi
           fi
 
-          # Ensure legacy path tools/bin/sdkmanager exists and points to active sdkmanager
           if [ -x "$SDK_ROOT/cmdline-tools/latest/bin/sdkmanager" ]; then
             ln -sf "$SDK_ROOT/cmdline-tools/latest/bin/sdkmanager" "$SDK_ROOT/tools/bin/sdkmanager"
           fi
