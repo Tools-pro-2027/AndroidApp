@@ -1,0 +1,917 @@
+{
+  "game": "WAFA",
+  "part": "Part 04",
+  "map_name": "WAFA_Main_Island",
+  "dimensions_meters": {
+    "width": 2400.0,
+    "length": 2400.0,
+    "sea_level": 0.0
+  },
+  "max_players": 50,
+  "orientation": "landscape",
+  "platform_target": "Android",
+  "zones": [
+    {
+      "id": "zone_central_city",
+      "name_ar": "المدينة المركزية",
+      "type": "urban_enterable",
+      "center": {
+        "x": 0.0,
+        "y": 18.0,
+        "z": 0.0
+      },
+      "radius": 380.0,
+      "enterable_buildings_count": 28,
+      "loot_density": "high"
+    },
+    {
+      "id": "zone_military_base",
+      "name_ar": "القاعدة العسكرية",
+      "type": "military",
+      "center": {
+        "x": -680.0,
+        "y": 32.0,
+        "z": -540.0
+      },
+      "radius": 290.0,
+      "enterable_buildings_count": 14,
+      "loot_density": "very_high"
+    },
+    {
+      "id": "zone_industrial_plant",
+      "name_ar": "المنطقة الصناعية",
+      "type": "industrial",
+      "center": {
+        "x": 640.0,
+        "y": 14.0,
+        "z": -480.0
+      },
+      "radius": 310.0,
+      "enterable_buildings_count": 16,
+      "loot_density": "high"
+    },
+    {
+      "id": "zone_highland_peaks",
+      "name_ar": "مرتفعات الجبال وأبراج المراقبة",
+      "type": "mountain_watchtowers",
+      "center": {
+        "x": -520.0,
+        "y": 145.0,
+        "z": 620.0
+      },
+      "radius": 360.0,
+      "watchtowers_count": 6,
+      "loot_density": "medium"
+    },
+    {
+      "id": "zone_dense_forest",
+      "name_ar": "الغابة الكثيفة",
+      "type": "forest_rocks",
+      "center": {
+        "x": 560.0,
+        "y": 28.0,
+        "z": 580.0
+      },
+      "radius": 350.0,
+      "loot_density": "medium"
+    },
+    {
+      "id": "zone_coastal_beaches",
+      "name_ar": "الشواطئ والجسور الساحلية",
+      "type": "beach_bridges",
+      "center": {
+        "x": 0.0,
+        "y": 3.0,
+        "z": -920.0
+      },
+      "radius": 420.0,
+      "bridges_count": 4,
+      "loot_density": "medium"
+    }
+  ],
+  "roads_and_bridges": [
+    {
+      "id": "ring_road_main",
+      "width": 14.0,
+      "surface": "asphalt"
+    },
+    {
+      "id": "north_south_highway",
+      "width": 16.0,
+      "surface": "asphalt"
+    },
+    {
+      "id": "coastal_bridge_01",
+      "width": 12.0,
+      "length": 180.0,
+      "surface": "concrete_steel"
+    },
+    {
+      "id": "coastal_bridge_02",
+      "width": 12.0,
+      "length": 180.0,
+      "surface": "concrete_steel"
+    }
+  ],
+  "vehicle_spawns": [
+    {
+      "id": "veh_01",
+      "type": "tactical_4x4",
+      "pos": {
+        "x": 60.0,
+        "y": 18.0,
+        "z": 85.0
+      }
+    },
+    {
+      "id": "veh_02",
+      "type": "tactical_4x4",
+      "pos": {
+        "x": -620.0,
+        "y": 32.0,
+        "z": -500.0
+      }
+    },
+    {
+      "id": "veh_03",
+      "type": "armored_truck",
+      "pos": {
+        "x": 590.0,
+        "y": 14.0,
+        "z": -430.0
+      }
+    },
+    {
+      "id": "veh_04",
+      "type": "fast_buggy",
+      "pos": {
+        "x": 20.0,
+        "y": 3.0,
+        "z": -860.0
+      }
+    },
+    {
+      "id": "veh_05",
+      "type": "tactical_4x4",
+      "pos": {
+        "x": 510.0,
+        "y": 28.0,
+        "z": 520.0
+      }
+    }
+  ],
+  "safe_zone_phases": [
+    {
+      "phase": 1,
+      "radius": 1050.0,
+      "shrink_seconds": 120,
+      "damage_per_sec": 2
+    },
+    {
+      "phase": 2,
+      "radius": 680.0,
+      "shrink_seconds": 90,
+      "damage_per_sec": 5
+    },
+    {
+      "phase": 3,
+      "radius": 380.0,
+      "shrink_seconds": 75,
+      "damage_per_sec": 10
+    },
+    {
+      "phase": 4,
+      "radius": 160.0,
+      "shrink_seconds": 60,
+      "damage_per_sec": 18
+    },
+    {
+      "phase": 5,
+      "radius": 45.0,
+      "shrink_seconds": 45,
+      "damage_per_sec": 30
+    }
+  ],
+  "loot_spawns": [
+    {
+      "id": "loot_001",
+      "zone_id": "zone_central_city",
+      "category": "weapon_smg",
+      "pos": {
+        "x": 200.0,
+        "y": 18.0,
+        "z": 0.0
+      }
+    },
+    {
+      "id": "loot_002",
+      "zone_id": "zone_central_city",
+      "category": "armor_vest",
+      "pos": {
+        "x": 173.21,
+        "y": 18.0,
+        "z": 100.0
+      }
+    },
+    {
+      "id": "loot_003",
+      "zone_id": "zone_central_city",
+      "category": "helmet",
+      "pos": {
+        "x": 100.0,
+        "y": 18.0,
+        "z": 173.21
+      }
+    },
+    {
+      "id": "loot_004",
+      "zone_id": "zone_central_city",
+      "category": "medkit",
+      "pos": {
+        "x": 0.0,
+        "y": 18.0,
+        "z": 200.0
+      }
+    },
+    {
+      "id": "loot_005",
+      "zone_id": "zone_central_city",
+      "category": "ammo",
+      "pos": {
+        "x": -100.0,
+        "y": 18.0,
+        "z": 173.21
+      }
+    },
+    {
+      "id": "loot_006",
+      "zone_id": "zone_central_city",
+      "category": "weapon_ar",
+      "pos": {
+        "x": -173.21,
+        "y": 18.0,
+        "z": 100.0
+      }
+    },
+    {
+      "id": "loot_007",
+      "zone_id": "zone_central_city",
+      "category": "weapon_smg",
+      "pos": {
+        "x": -200.0,
+        "y": 18.0,
+        "z": 0.0
+      }
+    },
+    {
+      "id": "loot_008",
+      "zone_id": "zone_central_city",
+      "category": "armor_vest",
+      "pos": {
+        "x": -173.21,
+        "y": 18.0,
+        "z": -100.0
+      }
+    },
+    {
+      "id": "loot_009",
+      "zone_id": "zone_central_city",
+      "category": "helmet",
+      "pos": {
+        "x": -100.0,
+        "y": 18.0,
+        "z": -173.21
+      }
+    },
+    {
+      "id": "loot_010",
+      "zone_id": "zone_central_city",
+      "category": "medkit",
+      "pos": {
+        "x": -0.0,
+        "y": 18.0,
+        "z": -200.0
+      }
+    },
+    {
+      "id": "loot_011",
+      "zone_id": "zone_central_city",
+      "category": "ammo",
+      "pos": {
+        "x": 100.0,
+        "y": 18.0,
+        "z": -173.21
+      }
+    },
+    {
+      "id": "loot_012",
+      "zone_id": "zone_central_city",
+      "category": "weapon_ar",
+      "pos": {
+        "x": 173.21,
+        "y": 18.0,
+        "z": -100.0
+      }
+    },
+    {
+      "id": "loot_013",
+      "zone_id": "zone_military_base",
+      "category": "weapon_smg",
+      "pos": {
+        "x": -491.5,
+        "y": 32.0,
+        "z": -540.0
+      }
+    },
+    {
+      "id": "loot_014",
+      "zone_id": "zone_military_base",
+      "category": "armor_vest",
+      "pos": {
+        "x": -516.75,
+        "y": 32.0,
+        "z": -445.75
+      }
+    },
+    {
+      "id": "loot_015",
+      "zone_id": "zone_military_base",
+      "category": "helmet",
+      "pos": {
+        "x": -585.75,
+        "y": 32.0,
+        "z": -376.75
+      }
+    },
+    {
+      "id": "loot_016",
+      "zone_id": "zone_military_base",
+      "category": "medkit",
+      "pos": {
+        "x": -680.0,
+        "y": 32.0,
+        "z": -351.5
+      }
+    },
+    {
+      "id": "loot_017",
+      "zone_id": "zone_military_base",
+      "category": "ammo",
+      "pos": {
+        "x": -774.25,
+        "y": 32.0,
+        "z": -376.75
+      }
+    },
+    {
+      "id": "loot_018",
+      "zone_id": "zone_military_base",
+      "category": "weapon_ar",
+      "pos": {
+        "x": -843.25,
+        "y": 32.0,
+        "z": -445.75
+      }
+    },
+    {
+      "id": "loot_019",
+      "zone_id": "zone_military_base",
+      "category": "weapon_smg",
+      "pos": {
+        "x": -868.5,
+        "y": 32.0,
+        "z": -540.0
+      }
+    },
+    {
+      "id": "loot_020",
+      "zone_id": "zone_military_base",
+      "category": "armor_vest",
+      "pos": {
+        "x": -843.25,
+        "y": 32.0,
+        "z": -634.25
+      }
+    },
+    {
+      "id": "loot_021",
+      "zone_id": "zone_military_base",
+      "category": "helmet",
+      "pos": {
+        "x": -774.25,
+        "y": 32.0,
+        "z": -703.25
+      }
+    },
+    {
+      "id": "loot_022",
+      "zone_id": "zone_military_base",
+      "category": "medkit",
+      "pos": {
+        "x": -680.0,
+        "y": 32.0,
+        "z": -728.5
+      }
+    },
+    {
+      "id": "loot_023",
+      "zone_id": "zone_military_base",
+      "category": "ammo",
+      "pos": {
+        "x": -585.75,
+        "y": 32.0,
+        "z": -703.25
+      }
+    },
+    {
+      "id": "loot_024",
+      "zone_id": "zone_military_base",
+      "category": "weapon_ar",
+      "pos": {
+        "x": -516.75,
+        "y": 32.0,
+        "z": -634.25
+      }
+    },
+    {
+      "id": "loot_025",
+      "zone_id": "zone_industrial_plant",
+      "category": "weapon_smg",
+      "pos": {
+        "x": 840.0,
+        "y": 14.0,
+        "z": -480.0
+      }
+    },
+    {
+      "id": "loot_026",
+      "zone_id": "zone_industrial_plant",
+      "category": "armor_vest",
+      "pos": {
+        "x": 813.21,
+        "y": 14.0,
+        "z": -380.0
+      }
+    },
+    {
+      "id": "loot_027",
+      "zone_id": "zone_industrial_plant",
+      "category": "helmet",
+      "pos": {
+        "x": 740.0,
+        "y": 14.0,
+        "z": -306.79
+      }
+    },
+    {
+      "id": "loot_028",
+      "zone_id": "zone_industrial_plant",
+      "category": "medkit",
+      "pos": {
+        "x": 640.0,
+        "y": 14.0,
+        "z": -280.0
+      }
+    },
+    {
+      "id": "loot_029",
+      "zone_id": "zone_industrial_plant",
+      "category": "ammo",
+      "pos": {
+        "x": 540.0,
+        "y": 14.0,
+        "z": -306.79
+      }
+    },
+    {
+      "id": "loot_030",
+      "zone_id": "zone_industrial_plant",
+      "category": "weapon_ar",
+      "pos": {
+        "x": 466.79,
+        "y": 14.0,
+        "z": -380.0
+      }
+    },
+    {
+      "id": "loot_031",
+      "zone_id": "zone_industrial_plant",
+      "category": "weapon_smg",
+      "pos": {
+        "x": 440.0,
+        "y": 14.0,
+        "z": -480.0
+      }
+    },
+    {
+      "id": "loot_032",
+      "zone_id": "zone_industrial_plant",
+      "category": "armor_vest",
+      "pos": {
+        "x": 466.79,
+        "y": 14.0,
+        "z": -580.0
+      }
+    },
+    {
+      "id": "loot_033",
+      "zone_id": "zone_industrial_plant",
+      "category": "helmet",
+      "pos": {
+        "x": 540.0,
+        "y": 14.0,
+        "z": -653.21
+      }
+    },
+    {
+      "id": "loot_034",
+      "zone_id": "zone_industrial_plant",
+      "category": "medkit",
+      "pos": {
+        "x": 640.0,
+        "y": 14.0,
+        "z": -680.0
+      }
+    },
+    {
+      "id": "loot_035",
+      "zone_id": "zone_industrial_plant",
+      "category": "ammo",
+      "pos": {
+        "x": 740.0,
+        "y": 14.0,
+        "z": -653.21
+      }
+    },
+    {
+      "id": "loot_036",
+      "zone_id": "zone_industrial_plant",
+      "category": "weapon_ar",
+      "pos": {
+        "x": 813.21,
+        "y": 14.0,
+        "z": -580.0
+      }
+    },
+    {
+      "id": "loot_037",
+      "zone_id": "zone_highland_peaks",
+      "category": "weapon_smg",
+      "pos": {
+        "x": -320.0,
+        "y": 145.0,
+        "z": 620.0
+      }
+    },
+    {
+      "id": "loot_038",
+      "zone_id": "zone_highland_peaks",
+      "category": "armor_vest",
+      "pos": {
+        "x": -346.79,
+        "y": 145.0,
+        "z": 720.0
+      }
+    },
+    {
+      "id": "loot_039",
+      "zone_id": "zone_highland_peaks",
+      "category": "helmet",
+      "pos": {
+        "x": -420.0,
+        "y": 145.0,
+        "z": 793.21
+      }
+    },
+    {
+      "id": "loot_040",
+      "zone_id": "zone_highland_peaks",
+      "category": "medkit",
+      "pos": {
+        "x": -520.0,
+        "y": 145.0,
+        "z": 820.0
+      }
+    },
+    {
+      "id": "loot_041",
+      "zone_id": "zone_highland_peaks",
+      "category": "ammo",
+      "pos": {
+        "x": -620.0,
+        "y": 145.0,
+        "z": 793.21
+      }
+    },
+    {
+      "id": "loot_042",
+      "zone_id": "zone_highland_peaks",
+      "category": "weapon_ar",
+      "pos": {
+        "x": -693.21,
+        "y": 145.0,
+        "z": 720.0
+      }
+    },
+    {
+      "id": "loot_043",
+      "zone_id": "zone_highland_peaks",
+      "category": "weapon_smg",
+      "pos": {
+        "x": -720.0,
+        "y": 145.0,
+        "z": 620.0
+      }
+    },
+    {
+      "id": "loot_044",
+      "zone_id": "zone_highland_peaks",
+      "category": "armor_vest",
+      "pos": {
+        "x": -693.21,
+        "y": 145.0,
+        "z": 520.0
+      }
+    },
+    {
+      "id": "loot_045",
+      "zone_id": "zone_highland_peaks",
+      "category": "helmet",
+      "pos": {
+        "x": -620.0,
+        "y": 145.0,
+        "z": 446.79
+      }
+    },
+    {
+      "id": "loot_046",
+      "zone_id": "zone_highland_peaks",
+      "category": "medkit",
+      "pos": {
+        "x": -520.0,
+        "y": 145.0,
+        "z": 420.0
+      }
+    },
+    {
+      "id": "loot_047",
+      "zone_id": "zone_highland_peaks",
+      "category": "ammo",
+      "pos": {
+        "x": -420.0,
+        "y": 145.0,
+        "z": 446.79
+      }
+    },
+    {
+      "id": "loot_048",
+      "zone_id": "zone_highland_peaks",
+      "category": "weapon_ar",
+      "pos": {
+        "x": -346.79,
+        "y": 145.0,
+        "z": 520.0
+      }
+    },
+    {
+      "id": "loot_049",
+      "zone_id": "zone_dense_forest",
+      "category": "weapon_smg",
+      "pos": {
+        "x": 760.0,
+        "y": 28.0,
+        "z": 580.0
+      }
+    },
+    {
+      "id": "loot_050",
+      "zone_id": "zone_dense_forest",
+      "category": "armor_vest",
+      "pos": {
+        "x": 733.21,
+        "y": 28.0,
+        "z": 680.0
+      }
+    },
+    {
+      "id": "loot_051",
+      "zone_id": "zone_dense_forest",
+      "category": "helmet",
+      "pos": {
+        "x": 660.0,
+        "y": 28.0,
+        "z": 753.21
+      }
+    },
+    {
+      "id": "loot_052",
+      "zone_id": "zone_dense_forest",
+      "category": "medkit",
+      "pos": {
+        "x": 560.0,
+        "y": 28.0,
+        "z": 780.0
+      }
+    },
+    {
+      "id": "loot_053",
+      "zone_id": "zone_dense_forest",
+      "category": "ammo",
+      "pos": {
+        "x": 460.0,
+        "y": 28.0,
+        "z": 753.21
+      }
+    },
+    {
+      "id": "loot_054",
+      "zone_id": "zone_dense_forest",
+      "category": "weapon_ar",
+      "pos": {
+        "x": 386.79,
+        "y": 28.0,
+        "z": 680.0
+      }
+    },
+    {
+      "id": "loot_055",
+      "zone_id": "zone_dense_forest",
+      "category": "weapon_smg",
+      "pos": {
+        "x": 360.0,
+        "y": 28.0,
+        "z": 580.0
+      }
+    },
+    {
+      "id": "loot_056",
+      "zone_id": "zone_dense_forest",
+      "category": "armor_vest",
+      "pos": {
+        "x": 386.79,
+        "y": 28.0,
+        "z": 480.0
+      }
+    },
+    {
+      "id": "loot_057",
+      "zone_id": "zone_dense_forest",
+      "category": "helmet",
+      "pos": {
+        "x": 460.0,
+        "y": 28.0,
+        "z": 406.79
+      }
+    },
+    {
+      "id": "loot_058",
+      "zone_id": "zone_dense_forest",
+      "category": "medkit",
+      "pos": {
+        "x": 560.0,
+        "y": 28.0,
+        "z": 380.0
+      }
+    },
+    {
+      "id": "loot_059",
+      "zone_id": "zone_dense_forest",
+      "category": "ammo",
+      "pos": {
+        "x": 660.0,
+        "y": 28.0,
+        "z": 406.79
+      }
+    },
+    {
+      "id": "loot_060",
+      "zone_id": "zone_dense_forest",
+      "category": "weapon_ar",
+      "pos": {
+        "x": 733.21,
+        "y": 28.0,
+        "z": 480.0
+      }
+    },
+    {
+      "id": "loot_061",
+      "zone_id": "zone_coastal_beaches",
+      "category": "weapon_smg",
+      "pos": {
+        "x": 200.0,
+        "y": 3.0,
+        "z": -920.0
+      }
+    },
+    {
+      "id": "loot_062",
+      "zone_id": "zone_coastal_beaches",
+      "category": "armor_vest",
+      "pos": {
+        "x": 173.21,
+        "y": 3.0,
+        "z": -820.0
+      }
+    },
+    {
+      "id": "loot_063",
+      "zone_id": "zone_coastal_beaches",
+      "category": "helmet",
+      "pos": {
+        "x": 100.0,
+        "y": 3.0,
+        "z": -746.79
+      }
+    },
+    {
+      "id": "loot_064",
+      "zone_id": "zone_coastal_beaches",
+      "category": "medkit",
+      "pos": {
+        "x": 0.0,
+        "y": 3.0,
+        "z": -720.0
+      }
+    },
+    {
+      "id": "loot_065",
+      "zone_id": "zone_coastal_beaches",
+      "category": "ammo",
+      "pos": {
+        "x": -100.0,
+        "y": 3.0,
+        "z": -746.79
+      }
+    },
+    {
+      "id": "loot_066",
+      "zone_id": "zone_coastal_beaches",
+      "category": "weapon_ar",
+      "pos": {
+        "x": -173.21,
+        "y": 3.0,
+        "z": -820.0
+      }
+    },
+    {
+      "id": "loot_067",
+      "zone_id": "zone_coastal_beaches",
+      "category": "weapon_smg",
+      "pos": {
+        "x": -200.0,
+        "y": 3.0,
+        "z": -920.0
+      }
+    },
+    {
+      "id": "loot_068",
+      "zone_id": "zone_coastal_beaches",
+      "category": "armor_vest",
+      "pos": {
+        "x": -173.21,
+        "y": 3.0,
+        "z": -1020.0
+      }
+    },
+    {
+      "id": "loot_069",
+      "zone_id": "zone_coastal_beaches",
+      "category": "helmet",
+      "pos": {
+        "x": -100.0,
+        "y": 3.0,
+        "z": -1093.21
+      }
+    },
+    {
+      "id": "loot_070",
+      "zone_id": "zone_coastal_beaches",
+      "category": "medkit",
+      "pos": {
+        "x": -0.0,
+        "y": 3.0,
+        "z": -1120.0
+      }
+    },
+    {
+      "id": "loot_071",
+      "zone_id": "zone_coastal_beaches",
+      "category": "ammo",
+      "pos": {
+        "x": 100.0,
+        "y": 3.0,
+        "z": -1093.21
+      }
+    },
+    {
+      "id": "loot_072",
+      "zone_id": "zone_coastal_beaches",
+      "category": "weapon_ar",
+      "pos": {
+        "x": 173.21,
+        "y": 3.0,
+        "z": -1020.0
+      }
+    }
+  ]
+}

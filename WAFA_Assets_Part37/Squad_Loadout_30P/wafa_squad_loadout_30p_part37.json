@@ -1,0 +1,19 @@
+{
+  "game": "WAFA",
+  "max_players": 30,
+  "rig_bones": 2000,
+  "full_weight_enforced": true,
+  "roster_characters": [
+    "WAFA_Character_CrimsonCommander",
+    "WAFA_Character_CrimsonReconUnit",
+    "WAFA_Character_CrimsonSniperV2",
+    "WAFA_Character_CrimsonBreacher",
+    "WAFA_Character_CrimsonMarksman",
+    "WAFA_Character_CrimsonMedicOps"
+  ],
+  "motion_weight_sync": {
+    "full_2000_bones_active": true,
+    "max_30_players_cap": true,
+    "wardrobe_gear_coupling": "FULL_INERTIA"
+  }
+}

@@ -1,0 +1,1335 @@
+{
+  "report": {
+    "game": "WAFA",
+    "parts_scanned": [
+      "WAFA_Assets_Part04",
+      "WAFA_Assets_Part05",
+      "WAFA_Assets_Part06",
+      "WAFA_Assets_Part07",
+      "WAFA_Assets_Part08",
+      "WAFA_Assets_Part09",
+      "WAFA_Assets_Part10",
+      "WAFA_Assets_Part11",
+      "WAFA_Assets_Part12",
+      "WAFA_Assets_Part13",
+      "WAFA_Assets_Part14",
+      "WAFA_Assets_Part15",
+      "WAFA_Assets_Part16",
+      "WAFA_Assets_Part17",
+      "WAFA_Assets_Part18",
+      "WAFA_Assets_Part19",
+      "WAFA_Assets_Part20",
+      "WAFA_Assets_Part21",
+      "WAFA_Assets_Part22",
+      "WAFA_Assets_Part23",
+      "WAFA_Assets_Part24",
+      "WAFA_Assets_Part25",
+      "WAFA_Assets_Part26",
+      "WAFA_Assets_Part27",
+      "WAFA_Assets_Part28",
+      "WAFA_Assets_Part29",
+      "WAFA_Assets_Part30",
+      "WAFA_Assets_Part31",
+      "WAFA_Assets_Part32",
+      "WAFA_Assets_Part33",
+      "WAFA_Assets_Part34",
+      "WAFA_Assets_Part35",
+      "WAFA_Assets_Part36",
+      "WAFA_Assets_Part37",
+      "WAFA_Assets_Part38",
+      "WAFA_Assets_Part39",
+      "WAFA_Assets_Part40",
+      "WAFA_Assets_Part41",
+      "WAFA_Assets_Part42",
+      "WAFA_Assets_Part43"
+    ],
+    "total_files": 318,
+    "total_bytes": 50351878,
+    "total_mb": 48.019,
+    "glb_files_checked": 74,
+    "invalid_glb_count": 0,
+    "missing_manifests": [],
+    "world_summary": {
+      "map_name": "WAFA_Main_Island",
+      "max_players": 50,
+      "zones_count": 6,
+      "vehicle_spawns_count": 5,
+      "loot_spawns_count": 72,
+      "safe_zone_phases_count": 5
+    }
+  },
+  "assets": [
+    {
+      "path": "WAFA_Assets_Part04/README_AR.md",
+      "bytes": 731
+    },
+    {
+      "path": "WAFA_Assets_Part04/Tools/audit_existing_zips.py",
+      "bytes": 1102
+    },
+    {
+      "path": "WAFA_Assets_Part04/Tools/build_world_layout.py",
+      "bytes": 6740
+    },
+    {
+      "path": "WAFA_Assets_Part04/Tools/generate_island_glb.py",
+      "bytes": 9457
+    },
+    {
+      "path": "WAFA_Assets_Part04/Tools/inspect_existing_glbs.py",
+      "bytes": 1987
+    },
+    {
+      "path": "WAFA_Assets_Part04/World/WAFA_MainIsland_Blockout.glb",
+      "bytes": 876044
+    },
+    {
+      "path": "WAFA_Assets_Part04/World/world_layout.json",
+      "bytes": 17511
+    },
+    {
+      "path": "WAFA_Assets_Part04/asset_manifest.json",
+      "bytes": 645
+    },
+    {
+      "path": "WAFA_Assets_Part05/Gear/WAFA_Gear_ArmorVest.glb",
+      "bytes": 4104
+    },
+    {
+      "path": "WAFA_Assets_Part05/Gear/WAFA_Gear_CombatBackpack.glb",
+      "bytes": 3080
+    },
+    {
+      "path": "WAFA_Assets_Part05/Gear/WAFA_Gear_TacticalHelmet.glb",
+      "bytes": 4088
+    },
+    {
+      "path": "WAFA_Assets_Part05/README_AR.md",
+      "bytes": 617
+    },
+    {
+      "path": "WAFA_Assets_Part05/Tools/generate_vehicles_weapons_gear.py",
+      "bytes": 12334
+    },
+    {
+      "path": "WAFA_Assets_Part05/Vehicles/WAFA_Vehicle_ArmoredTruck.glb",
+      "bytes": 41400
+    },
+    {
+      "path": "WAFA_Assets_Part05/Vehicles/WAFA_Vehicle_FastBuggy.glb",
+      "bytes": 27272
+    },
+    {
+      "path": "WAFA_Assets_Part05/Vehicles/WAFA_Vehicle_Tactical4x4.glb",
+      "bytes": 29300
+    },
+    {
+      "path": "WAFA_Assets_Part05/Weapons/WAFA_Weapon_AssaultRifle.glb",
+      "bytes": 6128
+    },
+    {
+      "path": "WAFA_Assets_Part05/Weapons/WAFA_Weapon_SMG.glb",
+      "bytes": 5120
+    },
+    {
+      "path": "WAFA_Assets_Part05/asset_manifest.json",
+      "bytes": 811
+    },
+    {
+      "path": "WAFA_Assets_Part06/Animations/WAFA_Anim_AimShoot.glb",
+      "bytes": 1292
+    },
+    {
+      "path": "WAFA_Assets_Part06/Animations/WAFA_Anim_Drive.glb",
+      "bytes": 1544
+    },
+    {
+      "path": "WAFA_Assets_Part06/Animations/WAFA_Anim_Idle.glb",
+      "bytes": 1668
+    },
+    {
+      "path": "WAFA_Assets_Part06/Animations/WAFA_Anim_Jump.glb",
+      "bytes": 1540
+    },
+    {
+      "path": "WAFA_Assets_Part06/Animations/WAFA_Anim_Sprint.glb",
+      "bytes": 1416
+    },
+    {
+      "path": "WAFA_Assets_Part06/Audio_VFX_UI/wafa_audio_vfx_ui.json",
+      "bytes": 1152
+    },
+    {
+      "path": "WAFA_Assets_Part06/README_AR.md",
+      "bytes": 472
+    },
+    {
+      "path": "WAFA_Assets_Part06/Tools/generate_animations_and_specs.py",
+      "bytes": 7449
+    },
+    {
+      "path": "WAFA_Assets_Part06/asset_manifest.json",
+      "bytes": 739
+    },
+    {
+      "path": "WAFA_Assets_Part07/Android_App_Scaffold/app/src/main/AndroidManifest.xml",
+      "bytes": 1121
+    },
+    {
+      "path": "WAFA_Assets_Part07/README_AR.md",
+      "bytes": 714
+    },
+    {
+      "path": "WAFA_Assets_Part07/Systems/__pycache__/lan_hotspot_netcode.cpython-314.pyc",
+      "bytes": 9804
+    },
+    {
+      "path": "WAFA_Assets_Part07/Systems/__pycache__/match_state_machine.cpython-314.pyc",
+      "bytes": 3023
+    },
+    {
+      "path": "WAFA_Assets_Part07/Systems/lan_hotspot_netcode.py",
+      "bytes": 4207
+    },
+    {
+      "path": "WAFA_Assets_Part07/Systems/match_state_machine.py",
+      "bytes": 1159
+    },
+    {
+      "path": "WAFA_Assets_Part07/Tools/build_project_readiness_report.py",
+      "bytes": 3742
+    },
+    {
+      "path": "WAFA_Assets_Part07/asset_manifest.json",
+      "bytes": 712
+    },
+    {
+      "path": "WAFA_Assets_Part08/README_AR.md",
+      "bytes": 320
+    },
+    {
+      "path": "WAFA_Assets_Part08/Tests/sim_50_players_hotspot.py",
+      "bytes": 4655
+    },
+    {
+      "path": "WAFA_Assets_Part08/Tools/generate_wardrobe_and_map_props.py",
+      "bytes": 6422
+    },
+    {
+      "path": "WAFA_Assets_Part08/Wardrobe_Props/WAFA_Gear_TacticalScope.glb",
+      "bytes": 3088
+    },
+    {
+      "path": "WAFA_Assets_Part08/Wardrobe_Props/WAFA_Prop_LootCrate.glb",
+      "bytes": 3052
+    },
+    {
+      "path": "WAFA_Assets_Part08/Wardrobe_Props/WAFA_Prop_WatchtowerBeacon.glb",
+      "bytes": 3132
+    },
+    {
+      "path": "WAFA_Assets_Part08/asset_manifest.json",
+      "bytes": 771
+    },
+    {
+      "path": "WAFA_Assets_Part09/Audio/WAFA_SFX_AssaultRifle_Shot.wav",
+      "bytes": 12392
+    },
+    {
+      "path": "WAFA_Assets_Part09/Audio/WAFA_SFX_Footstep_Terrain.wav",
+      "bytes": 6218
+    },
+    {
+      "path": "WAFA_Assets_Part09/Audio/WAFA_SFX_SMG_Shot.wav",
+      "bytes": 8422
+    },
+    {
+      "path": "WAFA_Assets_Part09/Audio/WAFA_SFX_SafeZone_Pulse.wav",
+      "bytes": 39734
+    },
+    {
+      "path": "WAFA_Assets_Part09/Audio/WAFA_SFX_Vehicle_EngineLoop.wav",
+      "bytes": 52964
+    },
+    {
+      "path": "WAFA_Assets_Part09/README_AR.md",
+      "bytes": 257
+    },
+    {
+      "path": "WAFA_Assets_Part09/Textures/WAFA_Crimson_Brand_Glow_512.png",
+      "bytes": 42158
+    },
+    {
+      "path": "WAFA_Assets_Part09/Textures/WAFA_Terrain_GrassRock_Albedo_512.png",
+      "bytes": 35528
+    },
+    {
+      "path": "WAFA_Assets_Part09/Textures/WAFA_Terrain_GrassRock_Roughness_512.png",
+      "bytes": 70288
+    },
+    {
+      "path": "WAFA_Assets_Part09/Tools/generate_real_audio_and_textures.py",
+      "bytes": 6217
+    },
+    {
+      "path": "WAFA_Assets_Part09/asset_manifest.json",
+      "bytes": 924
+    },
+    {
+      "path": "WAFA_Assets_Part10/README_AR.md",
+      "bytes": 243
+    },
+    {
+      "path": "WAFA_Assets_Part10/Tools/verify_and_merge_all_parts.py",
+      "bytes": 3784
+    },
+    {
+      "path": "WAFA_Assets_Part10/asset_manifest.json",
+      "bytes": 591
+    },
+    {
+      "path": "WAFA_Assets_Part10/merged_project_index.json",
+      "bytes": 33877
+    },
+    {
+      "path": "WAFA_Assets_Part11/Environment_Models/WAFA_Env_BoulderCluster.glb",
+      "bytes": 4076
+    },
+    {
+      "path": "WAFA_Assets_Part11/Environment_Models/WAFA_Env_PineTree.glb",
+      "bytes": 5068
+    },
+    {
+      "path": "WAFA_Assets_Part11/Game_UI_Systems/__pycache__/wafa_ui_wardrobe_engine.cpython-314.pyc",
+      "bytes": 6261
+    },
+    {
+      "path": "WAFA_Assets_Part11/Game_UI_Systems/saved_player_loadout.json",
+      "bytes": 486
+    },
+    {
+      "path": "WAFA_Assets_Part11/Game_UI_Systems/wafa_ui_wardrobe_engine.py",
+      "bytes": 2931
+    },
+    {
+      "path": "WAFA_Assets_Part11/README_AR.md",
+      "bytes": 407
+    },
+    {
+      "path": "WAFA_Assets_Part11/Textures_2K/WAFA_Military_Concrete_Albedo_2K.png",
+      "bytes": 2127978
+    },
+    {
+      "path": "WAFA_Assets_Part11/Textures_2K/WAFA_Road_Asphalt_Albedo_2K.png",
+      "bytes": 1349464
+    },
+    {
+      "path": "WAFA_Assets_Part11/Textures_2K/WAFA_Road_Asphalt_Normal_2K.png",
+      "bytes": 44841
+    },
+    {
+      "path": "WAFA_Assets_Part11/Tools/build_high_detail_assets.py",
+      "bytes": 9571
+    },
+    {
+      "path": "WAFA_Assets_Part11/Wardrobe_Models/WAFA_Wardrobe_CrimsonVisorHelmet.glb",
+      "bytes": 3120
+    },
+    {
+      "path": "WAFA_Assets_Part11/asset_manifest.json",
+      "bytes": 1067
+    },
+    {
+      "path": "WAFA_Assets_Part12/Gameplay_Loop/local_match_runner.py",
+      "bytes": 2991
+    },
+    {
+      "path": "WAFA_Assets_Part12/README_AR.md",
+      "bytes": 336
+    },
+    {
+      "path": "WAFA_Assets_Part12/Textures_2K/WAFA_Beach_Sand_Albedo_2K.png",
+      "bytes": 3716998
+    },
+    {
+      "path": "WAFA_Assets_Part12/Textures_2K/WAFA_Mountain_Rock_Albedo_2K.png",
+      "bytes": 2344478
+    },
+    {
+      "path": "WAFA_Assets_Part12/Textures_2K/WAFA_Tactical_Fabric_Roughness_2K.png",
+      "bytes": 180603
+    },
+    {
+      "path": "WAFA_Assets_Part12/Tools/generate_more_2k_textures.py",
+      "bytes": 3924
+    },
+    {
+      "path": "WAFA_Assets_Part12/asset_manifest.json",
+      "bytes": 858
+    },
+    {
+      "path": "WAFA_Assets_Part13/Gameplay_Configs/mobile_hud_controls.json",
+      "bytes": 1072
+    },
+    {
+      "path": "WAFA_Assets_Part13/Gameplay_Configs/weapon_vehicle_stats.json",
+      "bytes": 821
+    },
+    {
+      "path": "WAFA_Assets_Part13/Network_Tools/hotspot_two_device_test.py",
+      "bytes": 3809
+    },
+    {
+      "path": "WAFA_Assets_Part13/README_AR.md",
+      "bytes": 405
+    },
+    {
+      "path": "WAFA_Assets_Part13/Tools/generate_gameplay_configs.py",
+      "bytes": 3799
+    },
+    {
+      "path": "WAFA_Assets_Part13/asset_manifest.json",
+      "bytes": 872
+    },
+    {
+      "path": "WAFA_Assets_Part14/HighPoly_GLB/WAFA_HighPoly_AssaultRifle.glb",
+      "bytes": 91112
+    },
+    {
+      "path": "WAFA_Assets_Part14/HighPoly_GLB/WAFA_HighPoly_ReconSUV.glb",
+      "bytes": 59984
+    },
+    {
+      "path": "WAFA_Assets_Part14/README_AR.md",
+      "bytes": 291
+    },
+    {
+      "path": "WAFA_Assets_Part14/Textures_2K/WAFA_AmbientOcclusion_2K.png",
+      "bytes": 1064581
+    },
+    {
+      "path": "WAFA_Assets_Part14/Tools/upgrade_mesh_detail.py",
+      "bytes": 12356
+    },
+    {
+      "path": "WAFA_Assets_Part14/asset_manifest.json",
+      "bytes": 852
+    },
+    {
+      "path": "WAFA_Assets_Part15/README_AR.md",
+      "bytes": 193
+    },
+    {
+      "path": "WAFA_Assets_Part15/Renders/preview_assault_rifle.png",
+      "bytes": 5109
+    },
+    {
+      "path": "WAFA_Assets_Part15/Renders/preview_highpoly_suv.png",
+      "bytes": 8636
+    },
+    {
+      "path": "WAFA_Assets_Part15/Renders/preview_main_island.png",
+      "bytes": 27802
+    },
+    {
+      "path": "WAFA_Assets_Part15/Renders/preview_tactical_4x4.png",
+      "bytes": 10464
+    },
+    {
+      "path": "WAFA_Assets_Part15/Tools/__pycache__/render_glb_previews.cpython-314.pyc",
+      "bytes": 18177
+    },
+    {
+      "path": "WAFA_Assets_Part15/Tools/render_glb_previews.py",
+      "bytes": 10001
+    },
+    {
+      "path": "WAFA_Assets_Part15/asset_manifest.json",
+      "bytes": 898
+    },
+    {
+      "path": "WAFA_Assets_Part16/README_AR.md",
+      "bytes": 266
+    },
+    {
+      "path": "WAFA_Assets_Part16/Textures_2K/WAFA_PBR_MetallicRoughness_2K.png",
+      "bytes": 702658
+    },
+    {
+      "path": "WAFA_Assets_Part16/Textures_2K/WAFA_Terrain_Height_2K.png",
+      "bytes": 3306079
+    },
+    {
+      "path": "WAFA_Assets_Part16/Tools/build_ultra_realistic_assets.py",
+      "bytes": 10728
+    },
+    {
+      "path": "WAFA_Assets_Part16/Ultra_GLB/WAFA_Building_TacticalBunker.glb",
+      "bytes": 15064
+    },
+    {
+      "path": "WAFA_Assets_Part16/Ultra_GLB/WAFA_Vehicle_ReconArmored.glb",
+      "bytes": 9868
+    },
+    {
+      "path": "WAFA_Assets_Part16/asset_manifest.json",
+      "bytes": 962
+    },
+    {
+      "path": "WAFA_Assets_Part17/Animations_Clip/tactical_animation_clips.json",
+      "bytes": 8542
+    },
+    {
+      "path": "WAFA_Assets_Part17/Characters_Rigged/WAFA_Character_TacticalOperative.glb",
+      "bytes": 18540
+    },
+    {
+      "path": "WAFA_Assets_Part17/README_AR.md",
+      "bytes": 247
+    },
+    {
+      "path": "WAFA_Assets_Part17/Renders/preview_operative.png",
+      "bytes": 8239
+    },
+    {
+      "path": "WAFA_Assets_Part17/Renders/preview_recon_armored.png",
+      "bytes": 8860
+    },
+    {
+      "path": "WAFA_Assets_Part17/Renders/preview_tactical_bunker.png",
+      "bytes": 16105
+    },
+    {
+      "path": "WAFA_Assets_Part17/Tools/build_character_and_motion.py",
+      "bytes": 8819
+    },
+    {
+      "path": "WAFA_Assets_Part17/asset_manifest.json",
+      "bytes": 903
+    },
+    {
+      "path": "WAFA_Assets_Part18/Combat_Motion/camera_aim_recoil_system.json",
+      "bytes": 495
+    },
+    {
+      "path": "WAFA_Assets_Part18/Props_And_Gear/WAFA_Gear_TacticalHelmetV2.glb",
+      "bytes": 9904
+    },
+    {
+      "path": "WAFA_Assets_Part18/Props_And_Gear/WAFA_Prop_BarricadeSandbag.glb",
+      "bytes": 16848
+    },
+    {
+      "path": "WAFA_Assets_Part18/README_AR.md",
+      "bytes": 277
+    },
+    {
+      "path": "WAFA_Assets_Part18/Renders/preview_barricade.png",
+      "bytes": 6741
+    },
+    {
+      "path": "WAFA_Assets_Part18/Renders/preview_helmet_v2.png",
+      "bytes": 4872
+    },
+    {
+      "path": "WAFA_Assets_Part18/Tools/build_part18_combat_and_props.py",
+      "bytes": 8255
+    },
+    {
+      "path": "WAFA_Assets_Part18/asset_manifest.json",
+      "bytes": 972
+    },
+    {
+      "path": "WAFA_Assets_Part19/README_AR.md",
+      "bytes": 232
+    },
+    {
+      "path": "WAFA_Assets_Part19/Renders/preview_radar_tower.png",
+      "bytes": 7733
+    },
+    {
+      "path": "WAFA_Assets_Part19/Renders/preview_sniper_rifle.png",
+      "bytes": 4293
+    },
+    {
+      "path": "WAFA_Assets_Part19/Tools/build_part19_vehicles_and_sniper.py",
+      "bytes": 8512
+    },
+    {
+      "path": "WAFA_Assets_Part19/Vehicle_Physics/vehicle_suspension_and_terrain.json",
+      "bytes": 628
+    },
+    {
+      "path": "WAFA_Assets_Part19/Weapons_And_Towers/WAFA_Prop_RadarTower.glb",
+      "bytes": 11564
+    },
+    {
+      "path": "WAFA_Assets_Part19/Weapons_And_Towers/WAFA_Weapon_SniperRifle.glb",
+      "bytes": 9868
+    },
+    {
+      "path": "WAFA_Assets_Part19/asset_manifest.json",
+      "bytes": 1004
+    },
+    {
+      "path": "WAFA_Assets_Part20/Arena_Scenes/WAFA_Scene_CombatArena.glb",
+      "bytes": 74992
+    },
+    {
+      "path": "WAFA_Assets_Part20/Combat_Sim/ballistics_and_armor_sim.json",
+      "bytes": 622
+    },
+    {
+      "path": "WAFA_Assets_Part20/README_AR.md",
+      "bytes": 255
+    },
+    {
+      "path": "WAFA_Assets_Part20/Renders/preview_combat_arena.png",
+      "bytes": 22586
+    },
+    {
+      "path": "WAFA_Assets_Part20/Tools/build_part20_arena_and_ballistics.py",
+      "bytes": 8774
+    },
+    {
+      "path": "WAFA_Assets_Part20/asset_manifest.json",
+      "bytes": 946
+    },
+    {
+      "path": "WAFA_Assets_Part21/Maneuver_IK/tactical_maneuver_and_ik.json",
+      "bytes": 624
+    },
+    {
+      "path": "WAFA_Assets_Part21/README_AR.md",
+      "bytes": 252
+    },
+    {
+      "path": "WAFA_Assets_Part21/Renders/preview_tactical_pack_v2.png",
+      "bytes": 7324
+    },
+    {
+      "path": "WAFA_Assets_Part21/Renders/preview_watch_shelter.png",
+      "bytes": 12391
+    },
+    {
+      "path": "WAFA_Assets_Part21/Shelter_And_Pack/WAFA_Gear_TacticalPackV2.glb",
+      "bytes": 9884
+    },
+    {
+      "path": "WAFA_Assets_Part21/Shelter_And_Pack/WAFA_Prop_WatchPostShelter.glb",
+      "bytes": 9856
+    },
+    {
+      "path": "WAFA_Assets_Part21/Tools/build_part21_maneuver_and_shelter.py",
+      "bytes": 8163
+    },
+    {
+      "path": "WAFA_Assets_Part21/asset_manifest.json",
+      "bytes": 1076
+    },
+    {
+      "path": "WAFA_Assets_Part22/Drop_Gear/WAFA_Gear_ParachuteRig.glb",
+      "bytes": 18536
+    },
+    {
+      "path": "WAFA_Assets_Part22/Drop_Gear/WAFA_Prop_SupplyCrate.glb",
+      "bytes": 8128
+    },
+    {
+      "path": "WAFA_Assets_Part22/Parachute_Motion/parachuting_and_drop_motion.json",
+      "bytes": 279
+    },
+    {
+      "path": "WAFA_Assets_Part22/README_AR.md",
+      "bytes": 219
+    },
+    {
+      "path": "WAFA_Assets_Part22/Renders/preview_parachute_rig.png",
+      "bytes": 9481
+    },
+    {
+      "path": "WAFA_Assets_Part22/Renders/preview_supply_crate.png",
+      "bytes": 12541
+    },
+    {
+      "path": "WAFA_Assets_Part22/Tools/build_part22_parachute_and_crate.py",
+      "bytes": 7859
+    },
+    {
+      "path": "WAFA_Assets_Part22/asset_manifest.json",
+      "bytes": 1047
+    },
+    {
+      "path": "WAFA_Assets_Part23/Buggy_And_Fuel/WAFA_Prop_FuelBarrel.glb",
+      "bytes": 8128
+    },
+    {
+      "path": "WAFA_Assets_Part23/Buggy_And_Fuel/WAFA_Vehicle_FastBuggyV2.glb",
+      "bytes": 15048
+    },
+    {
+      "path": "WAFA_Assets_Part23/README_AR.md",
+      "bytes": 273
+    },
+    {
+      "path": "WAFA_Assets_Part23/Renders/preview_fast_buggy_v2.png",
+      "bytes": 10570
+    },
+    {
+      "path": "WAFA_Assets_Part23/Renders/preview_fuel_barrel.png",
+      "bytes": 12167
+    },
+    {
+      "path": "WAFA_Assets_Part23/Tools/build_part23_buggy_and_drift.py",
+      "bytes": 8028
+    },
+    {
+      "path": "WAFA_Assets_Part23/Vehicle_Drift/vehicle_chase_and_drift.json",
+      "bytes": 299
+    },
+    {
+      "path": "WAFA_Assets_Part23/asset_manifest.json",
+      "bytes": 1083
+    },
+    {
+      "path": "WAFA_Assets_Part24/Drone_And_Ammo/WAFA_Gear_ReconDroneV2.glb",
+      "bytes": 18556
+    },
+    {
+      "path": "WAFA_Assets_Part24/Drone_And_Ammo/WAFA_Prop_AmmoCache.glb",
+      "bytes": 6408
+    },
+    {
+      "path": "WAFA_Assets_Part24/README_AR.md",
+      "bytes": 249
+    },
+    {
+      "path": "WAFA_Assets_Part24/Recon_Optics/recon_scan_and_optics.json",
+      "bytes": 271
+    },
+    {
+      "path": "WAFA_Assets_Part24/Renders/preview_ammo_cache.png",
+      "bytes": 12009
+    },
+    {
+      "path": "WAFA_Assets_Part24/Renders/preview_recon_drone_v2.png",
+      "bytes": 9346
+    },
+    {
+      "path": "WAFA_Assets_Part24/Tools/build_part24_drone_and_ammo.py",
+      "bytes": 7885
+    },
+    {
+      "path": "WAFA_Assets_Part24/asset_manifest.json",
+      "bytes": 1102
+    },
+    {
+      "path": "WAFA_Assets_Part25/Med_And_Tent/WAFA_Gear_MedKitV2.glb",
+      "bytes": 8132
+    },
+    {
+      "path": "WAFA_Assets_Part25/Med_And_Tent/WAFA_Prop_FieldHospitalTent.glb",
+      "bytes": 13340
+    },
+    {
+      "path": "WAFA_Assets_Part25/README_AR.md",
+      "bytes": 281
+    },
+    {
+      "path": "WAFA_Assets_Part25/Renders/preview_hospital_tent.png",
+      "bytes": 11649
+    },
+    {
+      "path": "WAFA_Assets_Part25/Renders/preview_medkit_v2.png",
+      "bytes": 5613
+    },
+    {
+      "path": "WAFA_Assets_Part25/Tools/build_part25_med_and_zone.py",
+      "bytes": 8079
+    },
+    {
+      "path": "WAFA_Assets_Part25/Zone_Shockwave/safe_zone_and_shockwave.json",
+      "bytes": 351
+    },
+    {
+      "path": "WAFA_Assets_Part25/asset_manifest.json",
+      "bytes": 1150
+    },
+    {
+      "path": "WAFA_Assets_Part26/LMG_And_Beacon/WAFA_Prop_CommsBeacon.glb",
+      "bytes": 8104
+    },
+    {
+      "path": "WAFA_Assets_Part26/LMG_And_Beacon/WAFA_Weapon_HeavyLMGV2.glb",
+      "bytes": 11616
+    },
+    {
+      "path": "WAFA_Assets_Part26/README_AR.md",
+      "bytes": 245
+    },
+    {
+      "path": "WAFA_Assets_Part26/Renders/preview_comms_beacon.png",
+      "bytes": 6360
+    },
+    {
+      "path": "WAFA_Assets_Part26/Renders/preview_heavy_lmg_v2.png",
+      "bytes": 6123
+    },
+    {
+      "path": "WAFA_Assets_Part26/Suppression_Motion/close_quarters_and_suppression.json",
+      "bytes": 281
+    },
+    {
+      "path": "WAFA_Assets_Part26/Tools/build_part26_lmg_and_beacon.py",
+      "bytes": 8099
+    },
+    {
+      "path": "WAFA_Assets_Part26/asset_manifest.json",
+      "bytes": 1170
+    },
+    {
+      "path": "WAFA_Assets_Part27/Amphibious_Motion/amphibious_and_bridge_motion.json",
+      "bytes": 253
+    },
+    {
+      "path": "WAFA_Assets_Part27/Boat_And_Bridge/WAFA_Prop_TacticalBridgeSegment.glb",
+      "bytes": 15088
+    },
+    {
+      "path": "WAFA_Assets_Part27/Boat_And_Bridge/WAFA_Vehicle_ReconBoatV2.glb",
+      "bytes": 8152
+    },
+    {
+      "path": "WAFA_Assets_Part27/README_AR.md",
+      "bytes": 228
+    },
+    {
+      "path": "WAFA_Assets_Part27/Renders/preview_bridge_segment.png",
+      "bytes": 10187
+    },
+    {
+      "path": "WAFA_Assets_Part27/Renders/preview_recon_boat_v2.png",
+      "bytes": 7794
+    },
+    {
+      "path": "WAFA_Assets_Part27/Tools/build_part27_boat_and_bridge.py",
+      "bytes": 8084
+    },
+    {
+      "path": "WAFA_Assets_Part27/asset_manifest.json",
+      "bytes": 1198
+    },
+    {
+      "path": "WAFA_Assets_Part28/Air_Motion/airdrop_and_heli_motion.json",
+      "bytes": 250
+    },
+    {
+      "path": "WAFA_Assets_Part28/Heli_And_Flare/WAFA_Prop_FlareBeacon.glb",
+      "bytes": 6412
+    },
+    {
+      "path": "WAFA_Assets_Part28/Heli_And_Flare/WAFA_Vehicle_TacticalHeliV2.glb",
+      "bytes": 13332
+    },
+    {
+      "path": "WAFA_Assets_Part28/README_AR.md",
+      "bytes": 252
+    },
+    {
+      "path": "WAFA_Assets_Part28/Renders/preview_flare_beacon.png",
+      "bytes": 5494
+    },
+    {
+      "path": "WAFA_Assets_Part28/Renders/preview_tactical_heli_v2.png",
+      "bytes": 8660
+    },
+    {
+      "path": "WAFA_Assets_Part28/Tools/build_part28_heli_and_flare.py",
+      "bytes": 7901
+    },
+    {
+      "path": "WAFA_Assets_Part28/asset_manifest.json",
+      "bytes": 1196
+    },
+    {
+      "path": "WAFA_Assets_Part29/Combat_Details/WAFA_Prop_RemoteTurretV2.glb",
+      "bytes": 9864
+    },
+    {
+      "path": "WAFA_Assets_Part29/Combat_Details/ultra_combat_and_motion_4k.json",
+      "bytes": 316
+    },
+    {
+      "path": "WAFA_Assets_Part29/README_AR.md",
+      "bytes": 245
+    },
+    {
+      "path": "WAFA_Assets_Part29/Renders/preview_remote_turret_v2.png",
+      "bytes": 12314
+    },
+    {
+      "path": "WAFA_Assets_Part29/Textures_4K/WAFA_Albedo_4K.png",
+      "bytes": 21741932
+    },
+    {
+      "path": "WAFA_Assets_Part29/Textures_4K/WAFA_MetallicRoughness_4K.png",
+      "bytes": 4724398
+    },
+    {
+      "path": "WAFA_Assets_Part29/Textures_4K/WAFA_Normal_4K.png",
+      "bytes": 5503443
+    },
+    {
+      "path": "WAFA_Assets_Part29/Tools/build_part29_4k_and_combat.py",
+      "bytes": 10641
+    },
+    {
+      "path": "WAFA_Assets_Part29/asset_manifest.json",
+      "bytes": 1330
+    },
+    {
+      "path": "WAFA_Assets_Part30/Character_Wardrobe/WAFA_Character_WardrobePreset.glb",
+      "bytes": 20288
+    },
+    {
+      "path": "WAFA_Assets_Part30/Character_Wardrobe/wafa_wardrobe_and_characters.json",
+      "bytes": 1595
+    },
+    {
+      "path": "WAFA_Assets_Part30/README_AR.md",
+      "bytes": 287
+    },
+    {
+      "path": "WAFA_Assets_Part30/Renders/preview_wardrobe_character.png",
+      "bytes": 8763
+    },
+    {
+      "path": "WAFA_Assets_Part30/Rig_2000_Bones/wafa_2000_bone_skeleton.json",
+      "bytes": 348008
+    },
+    {
+      "path": "WAFA_Assets_Part30/Tools/build_part30_wardrobe_and_2000bones.py",
+      "bytes": 10756
+    },
+    {
+      "path": "WAFA_Assets_Part30/asset_manifest.json",
+      "bytes": 1324
+    },
+    {
+      "path": "WAFA_Assets_Part31/Exo_And_Locker/WAFA_Gear_CrimsonExoRig.glb",
+      "bytes": 11620
+    },
+    {
+      "path": "WAFA_Assets_Part31/Exo_And_Locker/WAFA_Prop_TacticalLocker.glb",
+      "bytes": 8120
+    },
+    {
+      "path": "WAFA_Assets_Part31/Match30_HeavyRig/match30_full_2000bones_weight.json",
+      "bytes": 313
+    },
+    {
+      "path": "WAFA_Assets_Part31/README_AR.md",
+      "bytes": 206
+    },
+    {
+      "path": "WAFA_Assets_Part31/Renders/preview_crimson_exo_rig.png",
+      "bytes": 7955
+    },
+    {
+      "path": "WAFA_Assets_Part31/Renders/preview_tactical_locker.png",
+      "bytes": 9499
+    },
+    {
+      "path": "WAFA_Assets_Part31/Tools/build_part31_match30_and_exo.py",
+      "bytes": 7964
+    },
+    {
+      "path": "WAFA_Assets_Part31/asset_manifest.json",
+      "bytes": 1344
+    },
+    {
+      "path": "WAFA_Assets_Part32/README_AR.md",
+      "bytes": 268
+    },
+    {
+      "path": "WAFA_Assets_Part32/Recon_And_Stand/WAFA_Character_CrimsonReconUnit.glb",
+      "bytes": 20304
+    },
+    {
+      "path": "WAFA_Assets_Part32/Recon_And_Stand/WAFA_Prop_ArmoryDisplayStand.glb",
+      "bytes": 8148
+    },
+    {
+      "path": "WAFA_Assets_Part32/Renders/preview_armory_display_stand.png",
+      "bytes": 9825
+    },
+    {
+      "path": "WAFA_Assets_Part32/Renders/preview_crimson_recon_unit.png",
+      "bytes": 8371
+    },
+    {
+      "path": "WAFA_Assets_Part32/Tools/build_part32_wardrobe_plus.py",
+      "bytes": 8658
+    },
+    {
+      "path": "WAFA_Assets_Part32/Wardrobe_Plus/wafa_wardrobe_expansion_part32.json",
+      "bytes": 738
+    },
+    {
+      "path": "WAFA_Assets_Part32/asset_manifest.json",
+      "bytes": 1400
+    },
+    {
+      "path": "WAFA_Assets_Part33/Character_Customizer/wafa_character_customizer_part33.json",
+      "bytes": 448
+    },
+    {
+      "path": "WAFA_Assets_Part33/Commander_And_Vest/WAFA_Character_CrimsonCommander.glb",
+      "bytes": 18564
+    },
+    {
+      "path": "WAFA_Assets_Part33/Commander_And_Vest/WAFA_Gear_HeavyCombatVestV2.glb",
+      "bytes": 9864
+    },
+    {
+      "path": "WAFA_Assets_Part33/README_AR.md",
+      "bytes": 307
+    },
+    {
+      "path": "WAFA_Assets_Part33/Renders/preview_crimson_commander.png",
+      "bytes": 8536
+    },
+    {
+      "path": "WAFA_Assets_Part33/Renders/preview_heavy_combat_vest_v2.png",
+      "bytes": 7415
+    },
+    {
+      "path": "WAFA_Assets_Part33/Tools/build_part33_commander_and_customizer.py",
+      "bytes": 8765
+    },
+    {
+      "path": "WAFA_Assets_Part33/asset_manifest.json",
+      "bytes": 1476
+    },
+    {
+      "path": "WAFA_Assets_Part34/README_AR.md",
+      "bytes": 293
+    },
+    {
+      "path": "WAFA_Assets_Part34/Renders/preview_crimson_sniper_v2.png",
+      "bytes": 7344
+    },
+    {
+      "path": "WAFA_Assets_Part34/Renders/preview_tactical_drop_pod.png",
+      "bytes": 10824
+    },
+    {
+      "path": "WAFA_Assets_Part34/Sniper_And_Pod/WAFA_Character_CrimsonSniperV2.glb",
+      "bytes": 11644
+    },
+    {
+      "path": "WAFA_Assets_Part34/Sniper_And_Pod/WAFA_Prop_TacticalDropPod.glb",
+      "bytes": 11592
+    },
+    {
+      "path": "WAFA_Assets_Part34/Tools/build_part34_sniper_and_pod.py",
+      "bytes": 8478
+    },
+    {
+      "path": "WAFA_Assets_Part34/Wardrobe_Matrix/wafa_wardrobe_loadout_matrix_part34.json",
+      "bytes": 511
+    },
+    {
+      "path": "WAFA_Assets_Part34/asset_manifest.json",
+      "bytes": 1459
+    },
+    {
+      "path": "WAFA_Assets_Part35/Breacher_And_Station/WAFA_Character_CrimsonBreacher.glb",
+      "bytes": 16820
+    },
+    {
+      "path": "WAFA_Assets_Part35/Breacher_And_Station/WAFA_Prop_CrimsonSupplyStation.glb",
+      "bytes": 9868
+    },
+    {
+      "path": "WAFA_Assets_Part35/Combat_Motion_2000/wafa_combat_motion_2000bones_part35.json",
+      "bytes": 282
+    },
+    {
+      "path": "WAFA_Assets_Part35/README_AR.md",
+      "bytes": 285
+    },
+    {
+      "path": "WAFA_Assets_Part35/Renders/preview_crimson_breacher.png",
+      "bytes": 9315
+    },
+    {
+      "path": "WAFA_Assets_Part35/Renders/preview_crimson_supply_station.png",
+      "bytes": 14120
+    },
+    {
+      "path": "WAFA_Assets_Part35/Tools/build_part35_breacher_and_motion.py",
+      "bytes": 8386
+    },
+    {
+      "path": "WAFA_Assets_Part35/asset_manifest.json",
+      "bytes": 1498
+    },
+    {
+      "path": "WAFA_Assets_Part36/Marksman_And_Console/WAFA_Character_CrimsonMarksman.glb",
+      "bytes": 15120
+    },
+    {
+      "path": "WAFA_Assets_Part36/Marksman_And_Console/WAFA_Prop_CrimsonCommandConsole.glb",
+      "bytes": 8164
+    },
+    {
+      "path": "WAFA_Assets_Part36/README_AR.md",
+      "bytes": 266
+    },
+    {
+      "path": "WAFA_Assets_Part36/Renders/preview_crimson_command_console.png",
+      "bytes": 8850
+    },
+    {
+      "path": "WAFA_Assets_Part36/Renders/preview_crimson_marksman.png",
+      "bytes": 7616
+    },
+    {
+      "path": "WAFA_Assets_Part36/Tools/build_part36_marksman_and_console.py",
+      "bytes": 8361
+    },
+    {
+      "path": "WAFA_Assets_Part36/Wardrobe_2000_Master/wafa_wardrobe_and_2000bones_master_part36.json",
+      "bytes": 286
+    },
+    {
+      "path": "WAFA_Assets_Part36/asset_manifest.json",
+      "bytes": 1528
+    },
+    {
+      "path": "WAFA_Assets_Part37/MedicOps_And_Radar/WAFA_Character_CrimsonMedicOps.glb",
+      "bytes": 11648
+    },
+    {
+      "path": "WAFA_Assets_Part37/MedicOps_And_Radar/WAFA_Prop_CrimsonFieldRadar.glb",
+      "bytes": 6416
+    },
+    {
+      "path": "WAFA_Assets_Part37/README_AR.md",
+      "bytes": 268
+    },
+    {
+      "path": "WAFA_Assets_Part37/Renders/preview_crimson_field_radar.png",
+      "bytes": 9150
+    },
+    {
+      "path": "WAFA_Assets_Part37/Renders/preview_crimson_medic_ops.png",
+      "bytes": 7085
+    },
+    {
+      "path": "WAFA_Assets_Part37/Squad_Loadout_30P/wafa_squad_loadout_30p_part37.json",
+      "bytes": 497
+    },
+    {
+      "path": "WAFA_Assets_Part37/Tools/build_part37_medicops_and_radar.py",
+      "bytes": 8185
+    },
+    {
+      "path": "WAFA_Assets_Part37/asset_manifest.json",
+      "bytes": 1515
+    },
+    {
+      "path": "WAFA_Assets_Part38/README_AR.md",
+      "bytes": 292
+    },
+    {
+      "path": "WAFA_Assets_Part38/Renders/preview_crimson_supply_rack.png",
+      "bytes": 11767
+    },
+    {
+      "path": "WAFA_Assets_Part38/Renders/preview_crimson_vanguard_v2.png",
+      "bytes": 7883
+    },
+    {
+      "path": "WAFA_Assets_Part38/Tools/build_part38_vanguard_and_rack.py",
+      "bytes": 8214
+    },
+    {
+      "path": "WAFA_Assets_Part38/Vanguard_And_Rack/WAFA_Character_CrimsonVanguardV2.glb",
+      "bytes": 13396
+    },
+    {
+      "path": "WAFA_Assets_Part38/Vanguard_And_Rack/WAFA_Prop_CrimsonSupplyRack.glb",
+      "bytes": 8128
+    },
+    {
+      "path": "WAFA_Assets_Part38/Wardrobe_Motion_30P/wafa_wardrobe_and_motion_30p_part38.json",
+      "bytes": 286
+    },
+    {
+      "path": "WAFA_Assets_Part38/asset_manifest.json",
+      "bytes": 1573
+    },
+    {
+      "path": "WAFA_Assets_Part39/README_AR.md",
+      "bytes": 287
+    },
+    {
+      "path": "WAFA_Assets_Part39/Renders/preview_crimson_ammo_depot.png",
+      "bytes": 12363
+    },
+    {
+      "path": "WAFA_Assets_Part39/Renders/preview_crimson_striker.png",
+      "bytes": 7528
+    },
+    {
+      "path": "WAFA_Assets_Part39/Striker_And_Depot/WAFA_Character_CrimsonStriker.glb",
+      "bytes": 13388
+    },
+    {
+      "path": "WAFA_Assets_Part39/Striker_And_Depot/WAFA_Prop_CrimsonAmmoDepot.glb",
+      "bytes": 8128
+    },
+    {
+      "path": "WAFA_Assets_Part39/Tools/build_part39_striker_and_depot.py",
+      "bytes": 8233
+    },
+    {
+      "path": "WAFA_Assets_Part39/Wardrobe_Armory_30P/wafa_wardrobe_armory_30p_part39.json",
+      "bytes": 279
+    },
+    {
+      "path": "WAFA_Assets_Part39/asset_manifest.json",
+      "bytes": 1584
+    },
+    {
+      "path": "WAFA_Assets_Part40/README_AR.md",
+      "bytes": 296
+    },
+    {
+      "path": "WAFA_Assets_Part40/Renders/preview_crimson_shadow_ops.png",
+      "bytes": 7165
+    },
+    {
+      "path": "WAFA_Assets_Part40/Renders/preview_crimson_tactical_gate.png",
+      "bytes": 9037
+    },
+    {
+      "path": "WAFA_Assets_Part40/ShadowOps_And_Gate/WAFA_Character_CrimsonShadowOps.glb",
+      "bytes": 11636
+    },
+    {
+      "path": "WAFA_Assets_Part40/ShadowOps_And_Gate/WAFA_Prop_CrimsonTacticalGate.glb",
+      "bytes": 8152
+    },
+    {
+      "path": "WAFA_Assets_Part40/Tools/build_part40_shadowops_and_gate.py",
+      "bytes": 8207
+    },
+    {
+      "path": "WAFA_Assets_Part40/Wardrobe_Sync_30P/wafa_wardrobe_motion_sync_30p_part40.json",
+      "bytes": 279
+    },
+    {
+      "path": "WAFA_Assets_Part40/asset_manifest.json",
+      "bytes": 1627
+    },
+    {
+      "path": "WAFA_Assets_Part41/Maps_Data/wafa_maps_erangel_and_arena_part41.json",
+      "bytes": 701
+    },
+    {
+      "path": "WAFA_Assets_Part41/Maps_GLB/WAFA_Map_ArenaGrid.glb",
+      "bytes": 21924
+    },
+    {
+      "path": "WAFA_Assets_Part41/Maps_GLB/WAFA_Map_ErangelWide.glb",
+      "bytes": 16748
+    },
+    {
+      "path": "WAFA_Assets_Part41/README_AR.md",
+      "bytes": 318
+    },
+    {
+      "path": "WAFA_Assets_Part41/Renders/preview_map_arena_grid.png",
+      "bytes": 11307
+    },
+    {
+      "path": "WAFA_Assets_Part41/Renders/preview_map_erangel_wide.png",
+      "bytes": 9593
+    },
+    {
+      "path": "WAFA_Assets_Part41/Tools/build_part41_maps_erangel_and_arena.py",
+      "bytes": 9008
+    },
+    {
+      "path": "WAFA_Assets_Part41/asset_manifest.json",
+      "bytes": 1605
+    },
+    {
+      "path": "WAFA_Assets_Part42/README_AR.md",
+      "bytes": 283
+    },
+    {
+      "path": "WAFA_Assets_Part42/Renders/preview_crimson_sentinel.png",
+      "bytes": 7690
+    },
+    {
+      "path": "WAFA_Assets_Part42/Renders/preview_crimson_tactical_bunker_v2.png",
+      "bytes": 10960
+    },
+    {
+      "path": "WAFA_Assets_Part42/Sentinel_And_BunkerV2/WAFA_Character_CrimsonSentinel.glb",
+      "bytes": 13392
+    },
+    {
+      "path": "WAFA_Assets_Part42/Sentinel_And_BunkerV2/WAFA_Prop_CrimsonTacticalBunkerV2.glb",
+      "bytes": 6436
+    },
+    {
+      "path": "WAFA_Assets_Part42/Tools/build_part42_sentinel_and_bunkerv2.py",
+      "bytes": 8314
+    },
+    {
+      "path": "WAFA_Assets_Part42/Wardrobe_Motion_42/wafa_wardrobe_and_motion_part42.json",
+      "bytes": 356
+    },
+    {
+      "path": "WAFA_Assets_Part42/asset_manifest.json",
+      "bytes": 1725
+    },
+    {
+      "path": "WAFA_Assets_Part43/Final_Roster_Sync/wafa_final_roster_30p_part43.json",
+      "bytes": 300
+    },
+    {
+      "path": "WAFA_Assets_Part43/README_AR.md",
+      "bytes": 260
+    },
+    {
+      "path": "WAFA_Assets_Part43/Renders/preview_crimson_arena_beacon.png",
+      "bytes": 8393
+    },
+    {
+      "path": "WAFA_Assets_Part43/Renders/preview_crimson_titan.png",
+      "bytes": 7779
+    },
+    {
+      "path": "WAFA_Assets_Part43/Titan_And_Beacon/WAFA_Character_CrimsonTitan.glb",
+      "bytes": 13364
+    },
+    {
+      "path": "WAFA_Assets_Part43/Titan_And_Beacon/WAFA_Prop_CrimsonArenaBeacon.glb",
+      "bytes": 6400
+    },
+    {
+      "path": "WAFA_Assets_Part43/Tools/build_part43_titan_and_beacon.py",
+      "bytes": 7949
+    },
+    {
+      "path": "WAFA_Assets_Part43/asset_manifest.json",
+      "bytes": 1696
+    }
+  ]
+}

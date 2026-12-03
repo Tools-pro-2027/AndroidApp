@@ -1,0 +1,12 @@
+{
+  "game": "WAFA",
+  "max_players": 30,
+  "rig_bones": 2000,
+  "full_weight_enforced": true,
+  "combat_motion_profiles": {
+    "tactical_slide_momentum": 1.38,
+    "heavy_recoil_bone_drive": 1.34,
+    "mantle_and_vault_weight": 1.29,
+    "cloth_and_vest_secondary_bones": 375
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "game": "WAFA",
+  "heli_flight": {
+    "cruise_speed_ms": 38.0,
+    "rotor_rpm": 420,
+    "hover_bob_amplitude_m": 0.18,
+    "airdrop_release_alt_m": 160.0
+  },
+  "flare_beacon": {
+    "signal_range_m": 900.0,
+    "smoke_duration_sec": 35.0
+  }
+}

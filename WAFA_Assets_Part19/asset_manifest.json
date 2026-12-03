@@ -1,0 +1,33 @@
+{
+  "package_name": "WAFA_Assets_Part19",
+  "version": "1.9.0-sniper-radar",
+  "game": "WAFA",
+  "description_ar": "مجسم بندقية قنص وبرج رادار تكتيكي مع إطارات حركة تعليق المركبات وتمايل الهيكل.",
+  "dependencies": [
+    "WAFA_Assets_Part01",
+    "WAFA_Assets_Part02",
+    "WAFA_Assets_Part03",
+    "WAFA_Assets_Part04",
+    "WAFA_Assets_Part05",
+    "WAFA_Assets_Part06",
+    "WAFA_Assets_Part07",
+    "WAFA_Assets_Part08",
+    "WAFA_Assets_Part09",
+    "WAFA_Assets_Part10",
+    "WAFA_Assets_Part11",
+    "WAFA_Assets_Part12",
+    "WAFA_Assets_Part13",
+    "WAFA_Assets_Part14",
+    "WAFA_Assets_Part15",
+    "WAFA_Assets_Part16",
+    "WAFA_Assets_Part17",
+    "WAFA_Assets_Part18"
+  ],
+  "files": [
+    "Weapons_And_Towers/WAFA_Weapon_SniperRifle.glb",
+    "Weapons_And_Towers/WAFA_Prop_RadarTower.glb",
+    "Vehicle_Physics/vehicle_suspension_and_terrain.json",
+    "Tools/build_part19_vehicles_and_sniper.py",
+    "README_AR.md"
+  ]
+}

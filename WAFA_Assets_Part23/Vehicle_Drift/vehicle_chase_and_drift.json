@@ -1,0 +1,14 @@
+{
+  "game": "WAFA",
+  "drift_dynamics": {
+    "drift_slip_angle_deg": 24.0,
+    "boost_impulse_ms": 12.5,
+    "handbrake_turn_multiplier": 1.45,
+    "fuel_consumption_per_sec_boost": 1.8
+  },
+  "explosive_barrel": {
+    "blast_radius_m": 7.5,
+    "max_damage": 95.0,
+    "fuse_delay_sec": 0.15
+  }
+}

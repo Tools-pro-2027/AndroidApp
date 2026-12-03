@@ -1,0 +1,22 @@
+{
+  "package_name": "WAFA_Assets_Part10",
+  "version": "1.0.0-rc1",
+  "game": "WAFA",
+  "description_ar": "فحص شامل لصحة ملفات GLB وحزم المشروع وتوليد فهرس الدمج الموحد.",
+  "dependencies": [
+    "WAFA_Assets_Part01",
+    "WAFA_Assets_Part02",
+    "WAFA_Assets_Part03",
+    "WAFA_Assets_Part04",
+    "WAFA_Assets_Part05",
+    "WAFA_Assets_Part06",
+    "WAFA_Assets_Part07",
+    "WAFA_Assets_Part08",
+    "WAFA_Assets_Part09"
+  ],
+  "files": [
+    "merged_project_index.json",
+    "Tools/verify_and_merge_all_parts.py",
+    "README_AR.md"
+  ]
+}

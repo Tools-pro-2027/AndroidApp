@@ -1,0 +1,41 @@
+{
+  "package_name": "WAFA_Assets_Part27",
+  "version": "2.7.0-boat-bridge",
+  "game": "WAFA",
+  "description_ar": "مجسم قارب استطلاع ومقطع جسر تكتيكي مع ملف حركة الأمواج والعبور المائي.",
+  "dependencies": [
+    "WAFA_Assets_Part01",
+    "WAFA_Assets_Part02",
+    "WAFA_Assets_Part03",
+    "WAFA_Assets_Part04",
+    "WAFA_Assets_Part05",
+    "WAFA_Assets_Part06",
+    "WAFA_Assets_Part07",
+    "WAFA_Assets_Part08",
+    "WAFA_Assets_Part09",
+    "WAFA_Assets_Part10",
+    "WAFA_Assets_Part11",
+    "WAFA_Assets_Part12",
+    "WAFA_Assets_Part13",
+    "WAFA_Assets_Part14",
+    "WAFA_Assets_Part15",
+    "WAFA_Assets_Part16",
+    "WAFA_Assets_Part17",
+    "WAFA_Assets_Part18",
+    "WAFA_Assets_Part19",
+    "WAFA_Assets_Part20",
+    "WAFA_Assets_Part21",
+    "WAFA_Assets_Part22",
+    "WAFA_Assets_Part23",
+    "WAFA_Assets_Part24",
+    "WAFA_Assets_Part25",
+    "WAFA_Assets_Part26"
+  ],
+  "files": [
+    "Boat_And_Bridge/WAFA_Vehicle_ReconBoatV2.glb",
+    "Boat_And_Bridge/WAFA_Prop_TacticalBridgeSegment.glb",
+    "Amphibious_Motion/amphibious_and_bridge_motion.json",
+    "Tools/build_part27_boat_and_bridge.py",
+    "README_AR.md"
+  ]
+}

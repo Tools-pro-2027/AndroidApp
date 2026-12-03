@@ -1,0 +1,43 @@
+{
+  "game": "WAFA",
+  "weapons": [
+    {
+      "id": "WAFA_Weapon_AssaultRifle",
+      "name_ar": "بندقية WAFA الهجومية",
+      "damage": 34,
+      "fire_rate_rpm": 620,
+      "mag_size": 30,
+      "reload_sec": 2.1,
+      "effective_range_m": 180.0
+    },
+    {
+      "id": "WAFA_Weapon_SMG",
+      "name_ar": "رشاش WAFA السريع",
+      "damage": 24,
+      "fire_rate_rpm": 850,
+      "mag_size": 35,
+      "reload_sec": 1.6,
+      "effective_range_m": 75.0
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "tactical_4x4",
+      "max_speed_kmh": 95,
+      "seats": 4,
+      "hp": 1200
+    },
+    {
+      "id": "armored_truck",
+      "max_speed_kmh": 72,
+      "seats": 6,
+      "hp": 2200
+    },
+    {
+      "id": "fast_buggy",
+      "max_speed_kmh": 115,
+      "seats": 2,
+      "hp": 800
+    }
+  ]
+}

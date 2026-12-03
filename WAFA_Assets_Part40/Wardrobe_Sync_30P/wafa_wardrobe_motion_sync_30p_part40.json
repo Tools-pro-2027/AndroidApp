@@ -1,0 +1,12 @@
+{
+  "game": "WAFA",
+  "max_players": 30,
+  "rig_bones": 2000,
+  "full_weight_enforced": true,
+  "shadow_ops_sync": {
+    "character_id": "WAFA_Character_CrimsonShadowOps",
+    "full_2000_bones_active": true,
+    "max_30_players_cap": true,
+    "cloak_and_gear_weight": 1.39
+  }
+}

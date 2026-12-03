@@ -1,0 +1,196 @@
+{
+  "found_zips": [
+    {
+      "file": "/data/data/com.termux/files/home/storage/downloads/WAFA_Assets_Part01.zip",
+      "size_bytes": 3234750,
+      "entries": [
+        {
+          "name": "WAFA_Assets_Part01/",
+          "size": 0
+        },
+        {
+          "name": "WAFA_Assets_Part01/asset_manifest.json",
+          "size": 435
+        },
+        {
+          "name": "WAFA_Assets_Part01/UI/",
+          "size": 0
+        },
+        {
+          "name": "WAFA_Assets_Part01/UI/Loading/",
+          "size": 0
+        },
+        {
+          "name": "WAFA_Assets_Part01/UI/Loading/wafa_loading_background.png",
+          "size": 3307977
+        },
+        {
+          "name": "WAFA_Assets_Part01/README_AR.md",
+          "size": 1318
+        },
+        {
+          "name": "WAFA_Assets_Part01/Documentation/",
+          "size": 0
+        }
+      ]
+    },
+    {
+      "file": "/data/data/com.termux/files/home/storage/downloads/WAFA_Assets_Part02.zip",
+      "size_bytes": 49985,
+      "entries": [
+        {
+          "name": "WAFA_Assets_Part02/",
+          "size": 0
+        },
+        {
+          "name": "WAFA_Assets_Part02/asset_manifest.json",
+          "size": 649
+        },
+        {
+          "name": "WAFA_Assets_Part02/Tools/",
+          "size": 0
+        },
+        {
+          "name": "WAFA_Assets_Part02/Tools/build_characters.py",
+          "size": 5948
+        },
+        {
+          "name": "WAFA_Assets_Part02/Characters/",
+          "size": 0
+        },
+        {
+          "name": "WAFA_Assets_Part02/Characters/WAFA_Female_BaseCharacter.glb",
+          "size": 74980
+        },
+        {
+          "name": "WAFA_Assets_Part02/Characters/WAFA_Male_BaseCharacter.glb",
+          "size": 72580
+        },
+        {
+          "name": "WAFA_Assets_Part02/README_AR.md",
+          "size": 2087
+        },
+        {
+          "name": "WAFA_Assets_Part02/Documentation/",
+          "size": 0
+        }
+      ]
+    },
+    {
+      "file": "/data/data/com.termux/files/home/storage/downloads/WAFA_Assets_Part03-1.zip",
+      "size_bytes": 2372675,
+      "entries": [
+        {
+          "name": "WAFA_Assets_Part03/asset_manifest.json",
+          "size": 1478
+        },
+        {
+          "name": "WAFA_Assets_Part03/README_AR.md",
+          "size": 3003
+        },
+        {
+          "name": "WAFA_Assets_Part03/Textures/Desert_Sand_Fabric_2K.png",
+          "size": 768539
+        },
+        {
+          "name": "WAFA_Assets_Part03/Textures/Recon_Olive_Fabric_2K.png",
+          "size": 771790
+        },
+        {
+          "name": "WAFA_Assets_Part03/Textures/Urban_Black_Fabric_2K.png",
+          "size": 748878
+        },
+        {
+          "name": "WAFA_Assets_Part03/Tools/build_wardrobe.py",
+          "size": 7849
+        },
+        {
+          "name": "WAFA_Assets_Part03/Documentation/Wardrobe_Preview.png",
+          "size": 25695
+        },
+        {
+          "name": "WAFA_Assets_Part03/Wardrobe/Outfits/WAFA_Recon_Olive_FullOutfit.glb",
+          "size": 63284
+        },
+        {
+          "name": "WAFA_Assets_Part03/Wardrobe/Outfits/WAFA_Desert_Sand_attachments.json",
+          "size": 1464
+        },
+        {
+          "name": "WAFA_Assets_Part03/Wardrobe/Outfits/WAFA_Urban_Black_attachments.json",
+          "size": 1464
+        },
+        {
+          "name": "WAFA_Assets_Part03/Wardrobe/Outfits/WAFA_Recon_Olive_attachments.json",
+          "size": 1464
+        },
+        {
+          "name": "WAFA_Assets_Part03/Wardrobe/Outfits/WAFA_Urban_Black_FullOutfit.glb",
+          "size": 63272
+        },
+        {
+          "name": "WAFA_Assets_Part03/Wardrobe/Outfits/WAFA_Desert_Sand_FullOutfit.glb",
+          "size": 63280
+        }
+      ]
+    },
+    {
+      "file": "/data/data/com.termux/files/home/storage/downloads/WAFA_Assets_Part03.zip",
+      "size_bytes": 2372675,
+      "entries": [
+        {
+          "name": "WAFA_Assets_Part03/asset_manifest.json",
+          "size": 1478
+        },
+        {
+          "name": "WAFA_Assets_Part03/README_AR.md",
+          "size": 3003
+        },
+        {
+          "name": "WAFA_Assets_Part03/Textures/Desert_Sand_Fabric_2K.png",
+          "size": 768539
+        },
+        {
+          "name": "WAFA_Assets_Part03/Textures/Recon_Olive_Fabric_2K.png",
+          "size": 771790
+        },
+        {
+          "name": "WAFA_Assets_Part03/Textures/Urban_Black_Fabric_2K.png",
+          "size": 748878
+        },
+        {
+          "name": "WAFA_Assets_Part03/Tools/build_wardrobe.py",
+          "size": 7849
+        },
+        {
+          "name": "WAFA_Assets_Part03/Documentation/Wardrobe_Preview.png",
+          "size": 25695
+        },
+        {
+          "name": "WAFA_Assets_Part03/Wardrobe/Outfits/WAFA_Recon_Olive_FullOutfit.glb",
+          "size": 63284
+        },
+        {
+          "name": "WAFA_Assets_Part03/Wardrobe/Outfits/WAFA_Desert_Sand_attachments.json",
+          "size": 1464
+        },
+        {
+          "name": "WAFA_Assets_Part03/Wardrobe/Outfits/WAFA_Urban_Black_attachments.json",
+          "size": 1464
+        },
+        {
+          "name": "WAFA_Assets_Part03/Wardrobe/Outfits/WAFA_Recon_Olive_attachments.json",
+          "size": 1464
+        },
+        {
+          "name": "WAFA_Assets_Part03/Wardrobe/Outfits/WAFA_Urban_Black_FullOutfit.glb",
+          "size": 63272
+        },
+        {
+          "name": "WAFA_Assets_Part03/Wardrobe/Outfits/WAFA_Desert_Sand_FullOutfit.glb",
+          "size": 63280
+        }
+      ]
+    }
+  ]
+}

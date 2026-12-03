@@ -1,0 +1,19 @@
+{
+  "package_name": "WAFA_Assets_Part04",
+  "version": "0.4.0-alpha",
+  "game": "WAFA",
+  "description_ar": "مخطط الخريطة الرئيسية ثلاثية الأبعاد، المناطق، الطرق والجسور، المركبات، الدوائر الآمنة، ونقاط الغنائم لـ 50 لاعبًا.",
+  "dependencies": [
+    "WAFA_Assets_Part01",
+    "WAFA_Assets_Part02",
+    "WAFA_Assets_Part03"
+  ],
+  "files": [
+    "World/world_layout.json",
+    "Tools/build_world_layout.py",
+    "README_AR.md",
+    "World/WAFA_MainIsland_Blockout.glb",
+    "Tools/generate_island_glb.py",
+    "Tools/inspect_existing_glbs.py"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "game": "WAFA",
+  "max_players": 30,
+  "rig_bones": 2000,
+  "full_weight_enforced": true,
+  "striker_armory_sync": {
+    "character_id": "WAFA_Character_CrimsonStriker",
+    "full_2000_bones_active": true,
+    "max_30_players_cap": true,
+    "gear_inertia_weight": 1.37
+  }
+}

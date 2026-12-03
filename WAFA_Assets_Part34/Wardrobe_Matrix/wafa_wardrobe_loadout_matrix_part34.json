@@ -1,0 +1,23 @@
+{
+  "game": "WAFA",
+  "max_players": 30,
+  "rig_bones": 2000,
+  "full_weight_enforced": true,
+  "loadout_matrix": [
+    {
+      "role": "RECON_SNIPER",
+      "character": "WAFA_Character_CrimsonSniperV2",
+      "gear_weight_scale": 1.32
+    },
+    {
+      "role": "SQUAD_COMMANDER",
+      "character": "WAFA_Character_CrimsonCommander",
+      "gear_weight_scale": 1.4
+    },
+    {
+      "role": "WARDROBE_VANGUARD",
+      "character": "WAFA_Character_WardrobePreset",
+      "gear_weight_scale": 1.35
+    }
+  ]
+}

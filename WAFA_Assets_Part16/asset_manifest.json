@@ -1,0 +1,31 @@
+{
+  "package_name": "WAFA_Assets_Part16",
+  "version": "1.6.0-ultra",
+  "game": "WAFA",
+  "description_ar": "مبنى تكتيكي متعدد الطوابق وعربة مصفحة مطورة مع خامات 2K لـ MetallicRoughness وHeight لرفع الواقعية.",
+  "dependencies": [
+    "WAFA_Assets_Part01",
+    "WAFA_Assets_Part02",
+    "WAFA_Assets_Part03",
+    "WAFA_Assets_Part04",
+    "WAFA_Assets_Part05",
+    "WAFA_Assets_Part06",
+    "WAFA_Assets_Part07",
+    "WAFA_Assets_Part08",
+    "WAFA_Assets_Part09",
+    "WAFA_Assets_Part10",
+    "WAFA_Assets_Part11",
+    "WAFA_Assets_Part12",
+    "WAFA_Assets_Part13",
+    "WAFA_Assets_Part14",
+    "WAFA_Assets_Part15"
+  ],
+  "files": [
+    "Textures_2K/WAFA_PBR_MetallicRoughness_2K.png",
+    "Textures_2K/WAFA_Terrain_Height_2K.png",
+    "Ultra_GLB/WAFA_Building_TacticalBunker.glb",
+    "Ultra_GLB/WAFA_Vehicle_ReconArmored.glb",
+    "Tools/build_ultra_realistic_assets.py",
+    "README_AR.md"
+  ]
+}

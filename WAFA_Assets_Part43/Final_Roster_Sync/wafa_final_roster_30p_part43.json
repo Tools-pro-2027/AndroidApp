@@ -1,0 +1,19 @@
+{
+  "game": "WAFA",
+  "max_players": 30,
+  "rig_bones": 2000,
+  "full_weight_enforced": true,
+  "maps_supported": [
+    "WAFA_MAP_ERANGEL_WIDE",
+    "WAFA_MAP_ARENA_GRID"
+  ],
+  "arena_grid_sizes": [
+    "1x1",
+    "2x2",
+    "3x3",
+    "4x4",
+    "5x5",
+    "6x6"
+  ],
+  "final_roster_ready": true
+}

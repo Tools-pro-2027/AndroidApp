@@ -1,0 +1,33 @@
+{
+  "package_name": "WAFA_Assets_Part20",
+  "version": "2.0.0-arena",
+  "game": "WAFA",
+  "description_ar": "مشهد ساحة قتال تفاعلي متعدد الأصول مع محاكاة مسار القذيفة وامتصاص الدروع.",
+  "dependencies": [
+    "WAFA_Assets_Part01",
+    "WAFA_Assets_Part02",
+    "WAFA_Assets_Part03",
+    "WAFA_Assets_Part04",
+    "WAFA_Assets_Part05",
+    "WAFA_Assets_Part06",
+    "WAFA_Assets_Part07",
+    "WAFA_Assets_Part08",
+    "WAFA_Assets_Part09",
+    "WAFA_Assets_Part10",
+    "WAFA_Assets_Part11",
+    "WAFA_Assets_Part12",
+    "WAFA_Assets_Part13",
+    "WAFA_Assets_Part14",
+    "WAFA_Assets_Part15",
+    "WAFA_Assets_Part16",
+    "WAFA_Assets_Part17",
+    "WAFA_Assets_Part18",
+    "WAFA_Assets_Part19"
+  ],
+  "files": [
+    "Arena_Scenes/WAFA_Scene_CombatArena.glb",
+    "Combat_Sim/ballistics_and_armor_sim.json",
+    "Tools/build_part20_arena_and_ballistics.py",
+    "README_AR.md"
+  ]
+}

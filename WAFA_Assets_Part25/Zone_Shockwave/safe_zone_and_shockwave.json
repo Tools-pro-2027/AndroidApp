@@ -1,0 +1,21 @@
+{
+  "game": "WAFA",
+  "safe_zone_shrink": {
+    "total_phases": 6,
+    "initial_radius_m": 1200.0,
+    "final_radius_m": 35.0,
+    "zone_dps_by_phase": [
+      1.5,
+      3.0,
+      5.5,
+      9.0,
+      14.0,
+      22.0
+    ]
+  },
+  "shockwave_motion": {
+    "max_radius_m": 14.0,
+    "expansion_speed_ms": 28.0,
+    "knockback_impulse_ms": 9.5
+  }
+}

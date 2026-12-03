@@ -1,0 +1,40 @@
+{
+  "game": "WAFA",
+  "mode": "PURE_PYTHON_OFFLINE_30P_2000BONES",
+  "max_players_cap": 30,
+  "rig_bones_full_weight": 2000,
+  "parts_detected": 40,
+  "assets_inventory": {
+    "glb_models": 74,
+    "png_renders": 71,
+    "json_configs": 82
+  },
+  "maps_ready": {
+    "erangel_wide": {
+      "game": "WAFA",
+      "map": "WAFA_MAP_ERANGEL_WIDE",
+      "arena_grid": "4x4",
+      "spawned_players": 30,
+      "max_players_cap": 30,
+      "rig_bones_per_player": 2000,
+      "full_weight_enforced": true
+    },
+    "arena_grid_2x2_sample": {
+      "game": "WAFA",
+      "map": "WAFA_MAP_ARENA_GRID",
+      "arena_grid": "2x2",
+      "spawned_players": 16,
+      "max_players_cap": 30,
+      "rig_bones_per_player": 2000,
+      "full_weight_enforced": true
+    },
+    "arena_supported_grids": [
+      "1x1",
+      "2x2",
+      "3x3",
+      "4x4",
+      "5x5",
+      "6x6"
+    ]
+  }
+}

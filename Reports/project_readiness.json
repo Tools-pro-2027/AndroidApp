@@ -1,0 +1,72 @@
+{
+  "game": "WAFA",
+  "parts_directories": [
+    {
+      "folder": "WAFA_Assets_Part04",
+      "file_count": 8,
+      "bytes": 914217,
+      "mb": 0.872
+    },
+    {
+      "folder": "WAFA_Assets_Part05",
+      "file_count": 11,
+      "bytes": 134254,
+      "mb": 0.128
+    },
+    {
+      "folder": "WAFA_Assets_Part06",
+      "file_count": 9,
+      "bytes": 17272,
+      "mb": 0.016
+    },
+    {
+      "folder": "WAFA_Assets_Part07",
+      "file_count": 8,
+      "bytes": 24482,
+      "mb": 0.023
+    },
+    {
+      "folder": "WAFA_Assets_Part08",
+      "file_count": 7,
+      "bytes": 21440,
+      "mb": 0.02
+    },
+    {
+      "folder": "WAFA_Assets_Part09",
+      "file_count": 11,
+      "bytes": 275102,
+      "mb": 0.262
+    }
+  ],
+  "zip_archives": [
+    {
+      "name": "WAFA_Assets_Part04.zip",
+      "bytes": 135747,
+      "mb": 0.129
+    },
+    {
+      "name": "WAFA_Assets_Part05.zip",
+      "bytes": 24408,
+      "mb": 0.023
+    },
+    {
+      "name": "WAFA_Assets_Part06.zip",
+      "bytes": 9663,
+      "mb": 0.009
+    },
+    {
+      "name": "WAFA_Assets_Part07.zip",
+      "bytes": 7783,
+      "mb": 0.007
+    },
+    {
+      "name": "WAFA_Assets_Part08.zip",
+      "bytes": 9624,
+      "mb": 0.009
+    }
+  ],
+  "current_real_assets_mb": 1.323,
+  "target_final_size_gb": 5.0,
+  "gap_to_5gb_mb": 5118.677,
+  "note_ar": "الأحجام الحالية تمثل النماذج الأولية والسكربتات والملفات الفعلية؛ الوصول إلى ~5GB يتطلب إضافة خامات PBR عالية الدقة ومجسمات بيئة وشخصيات وأصوات تفصيلية دون ملفات وهمية."
+}

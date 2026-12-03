@@ -1,0 +1,24 @@
+{
+  "package_name": "WAFA_Assets_Part05",
+  "version": "0.5.0-alpha",
+  "game": "WAFA",
+  "description_ar": "المركبات التكتيكية الثلاث، الأسلحة الأولية، ومعدات الخوذة والحقيبة والسترة بصيغة GLB.",
+  "dependencies": [
+    "WAFA_Assets_Part01",
+    "WAFA_Assets_Part02",
+    "WAFA_Assets_Part03",
+    "WAFA_Assets_Part04"
+  ],
+  "files": [
+    "Vehicles/WAFA_Vehicle_Tactical4x4.glb",
+    "Vehicles/WAFA_Vehicle_ArmoredTruck.glb",
+    "Vehicles/WAFA_Vehicle_FastBuggy.glb",
+    "Weapons/WAFA_Weapon_AssaultRifle.glb",
+    "Weapons/WAFA_Weapon_SMG.glb",
+    "Gear/WAFA_Gear_TacticalHelmet.glb",
+    "Gear/WAFA_Gear_CombatBackpack.glb",
+    "Gear/WAFA_Gear_ArmorVest.glb",
+    "Tools/generate_vehicles_weapons_gear.py",
+    "README_AR.md"
+  ]
+}

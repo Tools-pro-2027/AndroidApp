@@ -1,0 +1,12 @@
+{
+  "game": "WAFA",
+  "max_players": 30,
+  "rig_bones": 2000,
+  "full_weight_enforced": true,
+  "vanguard_motion_sync": {
+    "character_id": "WAFA_Character_CrimsonVanguardV2",
+    "full_2000_bones_active": true,
+    "max_30_players_cap": true,
+    "wardrobe_weight_factor": 1.36
+  }
+}

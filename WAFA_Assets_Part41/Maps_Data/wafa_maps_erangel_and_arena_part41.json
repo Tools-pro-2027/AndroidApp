@@ -1,0 +1,31 @@
+{
+  "game": "WAFA",
+  "max_players": 30,
+  "rig_bones": 2000,
+  "full_weight_enforced": true,
+  "maps": [
+    {
+      "id": "WAFA_MAP_ERANGEL_WIDE",
+      "name_ar": "خريطة إرانغيل الواسعة",
+      "type": "BATTLE_ROYALE_WIDE",
+      "glb": "Maps_GLB/WAFA_Map_ErangelWide.glb",
+      "max_players": 30
+    },
+    {
+      "id": "WAFA_MAP_ARENA_GRID",
+      "name_ar": "خريطة الساحة الشبكية",
+      "type": "TACTICAL_ARENA_GRID",
+      "glb": "Maps_GLB/WAFA_Map_ArenaGrid.glb",
+      "supported_grids": [
+        "1x1",
+        "2x2",
+        "3x3",
+        "4x4",
+        "5x5",
+        "6x6"
+      ],
+      "default_grid": "4x4",
+      "max_players": 30
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "simulated_at": "2026-12-03 19:53:18",
+  "max_players_configured": 50,
+  "players_joined": 50,
+  "ticks_simulated": 12,
+  "max_snapshot_bytes": 10538,
+  "mtu_safe_1200b": false,
+  "final_alive_count": 1,
+  "winner_id": "p_01",
+  "p_01_outcome": "VICTORY"
+}

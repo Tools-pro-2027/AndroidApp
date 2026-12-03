@@ -1,0 +1,23 @@
+{
+  "game": "WAFA",
+  "aim_transition_sec": 0.16,
+  "ads_fov_deg": 48.0,
+  "hip_fov_deg": 68.0,
+  "recoil_profiles": {
+    "WAFA_Weapon_AssaultRifle": {
+      "pitch_kick_deg": 1.35,
+      "yaw_jitter_deg": 0.45,
+      "recovery_rate": 9.5
+    },
+    "WAFA_Weapon_SMG": {
+      "pitch_kick_deg": 0.95,
+      "yaw_jitter_deg": 0.65,
+      "recovery_rate": 11.0
+    }
+  },
+  "camera_shake": {
+    "sprint_amplitude": 0.035,
+    "explosion_amplitude": 0.24,
+    "vehicle_bump_amplitude": 0.08
+  }
+}

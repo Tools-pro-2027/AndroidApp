@@ -1,0 +1,30 @@
+{
+  "package_name": "WAFA_Assets_Part15",
+  "version": "1.5.0-beta",
+  "game": "WAFA",
+  "description_ar": "صور معاينة ثلاثية الأبعاد مُولَّدة مباشرة من ملفات GLB لفحص الشكل والظلال قبل الدمج النهائي.",
+  "dependencies": [
+    "WAFA_Assets_Part01",
+    "WAFA_Assets_Part02",
+    "WAFA_Assets_Part03",
+    "WAFA_Assets_Part04",
+    "WAFA_Assets_Part05",
+    "WAFA_Assets_Part06",
+    "WAFA_Assets_Part07",
+    "WAFA_Assets_Part08",
+    "WAFA_Assets_Part09",
+    "WAFA_Assets_Part10",
+    "WAFA_Assets_Part11",
+    "WAFA_Assets_Part12",
+    "WAFA_Assets_Part13",
+    "WAFA_Assets_Part14"
+  ],
+  "files": [
+    "Renders/preview_main_island.png",
+    "Renders/preview_tactical_4x4.png",
+    "Renders/preview_assault_rifle.png",
+    "Renders/preview_highpoly_suv.png",
+    "Tools/render_glb_previews.py",
+    "README_AR.md"
+  ]
+}

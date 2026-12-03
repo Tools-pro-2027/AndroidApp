@@ -1,0 +1,15 @@
+{
+  "game": "WAFA",
+  "texture_tier": "4K_4096x4096",
+  "combat_details": {
+    "hit_stop_ms": 18,
+    "armor_crack_threshold": 25.0,
+    "headshot_multiplier": 2.15,
+    "limb_multiplier": 0.78
+  },
+  "motion_blend": {
+    "locomotion_blend_sec": 0.14,
+    "aim_blend_sec": 0.12,
+    "turn_in_place_deg": 45.0
+  }
+}

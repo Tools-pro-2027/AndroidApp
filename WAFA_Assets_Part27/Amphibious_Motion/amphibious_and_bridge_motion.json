@@ -1,0 +1,13 @@
+{
+  "game": "WAFA",
+  "boat_motion": {
+    "cruise_speed_ms": 22.0,
+    "boost_speed_ms": 34.0,
+    "wave_bob_amplitude_m": 0.28,
+    "wave_pitch_deg": 4.5
+  },
+  "bridge_crossing": {
+    "lane_width_m": 4.2,
+    "choke_point_alert_radius_m": 45.0
+  }
+}

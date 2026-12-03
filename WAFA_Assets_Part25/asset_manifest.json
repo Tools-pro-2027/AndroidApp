@@ -1,0 +1,39 @@
+{
+  "package_name": "WAFA_Assets_Part25",
+  "version": "2.5.0-zone-med",
+  "game": "WAFA",
+  "description_ar": "مجسم خيمة إسعاف ميداني وحقيبة إسعاف مطورة مع ملف انكماش المنطقة الآمنة والموجات الصادمة.",
+  "dependencies": [
+    "WAFA_Assets_Part01",
+    "WAFA_Assets_Part02",
+    "WAFA_Assets_Part03",
+    "WAFA_Assets_Part04",
+    "WAFA_Assets_Part05",
+    "WAFA_Assets_Part06",
+    "WAFA_Assets_Part07",
+    "WAFA_Assets_Part08",
+    "WAFA_Assets_Part09",
+    "WAFA_Assets_Part10",
+    "WAFA_Assets_Part11",
+    "WAFA_Assets_Part12",
+    "WAFA_Assets_Part13",
+    "WAFA_Assets_Part14",
+    "WAFA_Assets_Part15",
+    "WAFA_Assets_Part16",
+    "WAFA_Assets_Part17",
+    "WAFA_Assets_Part18",
+    "WAFA_Assets_Part19",
+    "WAFA_Assets_Part20",
+    "WAFA_Assets_Part21",
+    "WAFA_Assets_Part22",
+    "WAFA_Assets_Part23",
+    "WAFA_Assets_Part24"
+  ],
+  "files": [
+    "Med_And_Tent/WAFA_Prop_FieldHospitalTent.glb",
+    "Med_And_Tent/WAFA_Gear_MedKitV2.glb",
+    "Zone_Shockwave/safe_zone_and_shockwave.json",
+    "Tools/build_part25_med_and_zone.py",
+    "README_AR.md"
+  ]
+}

@@ -1,0 +1,347 @@
+{
+  "game": "WAFA",
+  "clips": {
+    "sprint_cycle": [
+      {
+        "t": 0.0,
+        "pelvis_bob_y": 0.0,
+        "left_leg_pitch_deg": 0.0,
+        "right_leg_pitch_deg": -0.0,
+        "weapon_recoil_z": -0.0
+      },
+      {
+        "t": 0.062,
+        "pelvis_bob_y": 0.0331,
+        "left_leg_pitch_deg": 15.71,
+        "right_leg_pitch_deg": -15.71,
+        "weapon_recoil_z": -0.0595
+      },
+      {
+        "t": 0.125,
+        "pelvis_bob_y": 0.0436,
+        "left_leg_pitch_deg": 20.72,
+        "right_leg_pitch_deg": -20.72,
+        "weapon_recoil_z": -0.0
+      },
+      {
+        "t": 0.188,
+        "pelvis_bob_y": 0.0244,
+        "left_leg_pitch_deg": 11.61,
+        "right_leg_pitch_deg": -11.61,
+        "weapon_recoil_z": -0.0
+      },
+      {
+        "t": 0.25,
+        "pelvis_bob_y": 0.0114,
+        "left_leg_pitch_deg": -5.41,
+        "right_leg_pitch_deg": 5.41,
+        "weapon_recoil_z": -0.03
+      },
+      {
+        "t": 0.312,
+        "pelvis_bob_y": 0.0395,
+        "left_leg_pitch_deg": -18.74,
+        "right_leg_pitch_deg": 18.74,
+        "weapon_recoil_z": -0.0476
+      },
+      {
+        "t": 0.375,
+        "pelvis_bob_y": 0.0407,
+        "left_leg_pitch_deg": -19.31,
+        "right_leg_pitch_deg": 19.31,
+        "weapon_recoil_z": -0.0
+      },
+      {
+        "t": 0.438,
+        "pelvis_bob_y": 0.0141,
+        "left_leg_pitch_deg": -6.72,
+        "right_leg_pitch_deg": 6.72,
+        "weapon_recoil_z": -0.0
+      },
+      {
+        "t": 0.5,
+        "pelvis_bob_y": 0.022,
+        "left_leg_pitch_deg": 10.45,
+        "right_leg_pitch_deg": -10.45,
+        "weapon_recoil_z": -0.052
+      },
+      {
+        "t": 0.562,
+        "pelvis_bob_y": 0.0432,
+        "left_leg_pitch_deg": 20.5,
+        "right_leg_pitch_deg": -20.5,
+        "weapon_recoil_z": -0.023
+      },
+      {
+        "t": 0.625,
+        "pelvis_bob_y": 0.0349,
+        "left_leg_pitch_deg": 16.58,
+        "right_leg_pitch_deg": -16.58,
+        "weapon_recoil_z": -0.0
+      },
+      {
+        "t": 0.688,
+        "pelvis_bob_y": 0.0029,
+        "left_leg_pitch_deg": 1.37,
+        "right_leg_pitch_deg": -1.37,
+        "weapon_recoil_z": -0.0
+      },
+      {
+        "t": 0.75,
+        "pelvis_bob_y": 0.0311,
+        "left_leg_pitch_deg": -14.78,
+        "right_leg_pitch_deg": 14.78,
+        "weapon_recoil_z": -0.06
+      },
+      {
+        "t": 0.812,
+        "pelvis_bob_y": 0.0439,
+        "left_leg_pitch_deg": -20.86,
+        "right_leg_pitch_deg": 20.86,
+        "weapon_recoil_z": -0.0
+      },
+      {
+        "t": 0.875,
+        "pelvis_bob_y": 0.0268,
+        "left_leg_pitch_deg": -12.72,
+        "right_leg_pitch_deg": 12.72,
+        "weapon_recoil_z": -0.0
+      },
+      {
+        "t": 0.938,
+        "pelvis_bob_y": 0.0086,
+        "left_leg_pitch_deg": 4.08,
+        "right_leg_pitch_deg": -4.08,
+        "weapon_recoil_z": -0.023
+      }
+    ],
+    "aim_strafe": [
+      {
+        "t": 0.0,
+        "pelvis_bob_y": 0.0,
+        "left_leg_pitch_deg": 0.0,
+        "right_leg_pitch_deg": -0.0,
+        "weapon_recoil_z": -0.0
+      },
+      {
+        "t": 0.062,
+        "pelvis_bob_y": 0.0059,
+        "left_leg_pitch_deg": 2.78,
+        "right_leg_pitch_deg": -2.78,
+        "weapon_recoil_z": -0.0446
+      },
+      {
+        "t": 0.125,
+        "pelvis_bob_y": 0.0107,
+        "left_leg_pitch_deg": 5.08,
+        "right_leg_pitch_deg": -5.08,
+        "weapon_recoil_z": -0.0597
+      },
+      {
+        "t": 0.188,
+        "pelvis_bob_y": 0.0137,
+        "left_leg_pitch_deg": 6.51,
+        "right_leg_pitch_deg": -6.51,
+        "weapon_recoil_z": -0.0353
+      },
+      {
+        "t": 0.25,
+        "pelvis_bob_y": 0.0143,
+        "left_leg_pitch_deg": 6.8,
+        "right_leg_pitch_deg": -6.8,
+        "weapon_recoil_z": -0.0
+      },
+      {
+        "t": 0.312,
+        "pelvis_bob_y": 0.0125,
+        "left_leg_pitch_deg": 5.92,
+        "right_leg_pitch_deg": -5.92,
+        "weapon_recoil_z": -0.0
+      },
+      {
+        "t": 0.375,
+        "pelvis_bob_y": 0.0085,
+        "left_leg_pitch_deg": 4.02,
+        "right_leg_pitch_deg": -4.02,
+        "weapon_recoil_z": -0.0
+      },
+      {
+        "t": 0.438,
+        "pelvis_bob_y": 0.003,
+        "left_leg_pitch_deg": 1.42,
+        "right_leg_pitch_deg": -1.42,
+        "weapon_recoil_z": -0.0
+      },
+      {
+        "t": 0.5,
+        "pelvis_bob_y": 0.003,
+        "left_leg_pitch_deg": -1.42,
+        "right_leg_pitch_deg": 1.42,
+        "weapon_recoil_z": -0.0244
+      },
+      {
+        "t": 0.562,
+        "pelvis_bob_y": 0.0085,
+        "left_leg_pitch_deg": -4.02,
+        "right_leg_pitch_deg": 4.02,
+        "weapon_recoil_z": -0.0571
+      },
+      {
+        "t": 0.625,
+        "pelvis_bob_y": 0.0125,
+        "left_leg_pitch_deg": -5.92,
+        "right_leg_pitch_deg": 5.92,
+        "weapon_recoil_z": -0.052
+      },
+      {
+        "t": 0.688,
+        "pelvis_bob_y": 0.0143,
+        "left_leg_pitch_deg": -6.8,
+        "right_leg_pitch_deg": 6.8,
+        "weapon_recoil_z": -0.0125
+      },
+      {
+        "t": 0.75,
+        "pelvis_bob_y": 0.0137,
+        "left_leg_pitch_deg": -6.51,
+        "right_leg_pitch_deg": 6.51,
+        "weapon_recoil_z": -0.0
+      },
+      {
+        "t": 0.812,
+        "pelvis_bob_y": 0.0107,
+        "left_leg_pitch_deg": -5.08,
+        "right_leg_pitch_deg": 5.08,
+        "weapon_recoil_z": -0.0
+      },
+      {
+        "t": 0.875,
+        "pelvis_bob_y": 0.0059,
+        "left_leg_pitch_deg": -2.78,
+        "right_leg_pitch_deg": 2.78,
+        "weapon_recoil_z": -0.0
+      },
+      {
+        "t": 0.938,
+        "pelvis_bob_y": 0.0,
+        "left_leg_pitch_deg": -0.0,
+        "right_leg_pitch_deg": 0.0,
+        "weapon_recoil_z": -0.0
+      }
+    ],
+    "jump_vault": [
+      {
+        "t": 0.0,
+        "pelvis_bob_y": 0.0,
+        "left_leg_pitch_deg": 0.0,
+        "right_leg_pitch_deg": -0.0,
+        "weapon_recoil_z": -0.0
+      },
+      {
+        "t": 0.062,
+        "pelvis_bob_y": 0.0093,
+        "left_leg_pitch_deg": 4.43,
+        "right_leg_pitch_deg": -4.43,
+        "weapon_recoil_z": -0.03
+      },
+      {
+        "t": 0.125,
+        "pelvis_bob_y": 0.018,
+        "left_leg_pitch_deg": 8.55,
+        "right_leg_pitch_deg": -8.55,
+        "weapon_recoil_z": -0.052
+      },
+      {
+        "t": 0.188,
+        "pelvis_bob_y": 0.0255,
+        "left_leg_pitch_deg": 12.09,
+        "right_leg_pitch_deg": -12.09,
+        "weapon_recoil_z": -0.06
+      },
+      {
+        "t": 0.25,
+        "pelvis_bob_y": 0.0312,
+        "left_leg_pitch_deg": 14.81,
+        "right_leg_pitch_deg": -14.81,
+        "weapon_recoil_z": -0.052
+      },
+      {
+        "t": 0.312,
+        "pelvis_bob_y": 0.0348,
+        "left_leg_pitch_deg": 16.52,
+        "right_leg_pitch_deg": -16.52,
+        "weapon_recoil_z": -0.03
+      },
+      {
+        "t": 0.375,
+        "pelvis_bob_y": 0.036,
+        "left_leg_pitch_deg": 17.1,
+        "right_leg_pitch_deg": -17.1,
+        "weapon_recoil_z": -0.0
+      },
+      {
+        "t": 0.438,
+        "pelvis_bob_y": 0.0348,
+        "left_leg_pitch_deg": 16.52,
+        "right_leg_pitch_deg": -16.52,
+        "weapon_recoil_z": -0.0
+      },
+      {
+        "t": 0.5,
+        "pelvis_bob_y": 0.0312,
+        "left_leg_pitch_deg": 14.81,
+        "right_leg_pitch_deg": -14.81,
+        "weapon_recoil_z": -0.0
+      },
+      {
+        "t": 0.562,
+        "pelvis_bob_y": 0.0255,
+        "left_leg_pitch_deg": 12.09,
+        "right_leg_pitch_deg": -12.09,
+        "weapon_recoil_z": -0.0
+      },
+      {
+        "t": 0.625,
+        "pelvis_bob_y": 0.018,
+        "left_leg_pitch_deg": 8.55,
+        "right_leg_pitch_deg": -8.55,
+        "weapon_recoil_z": -0.0
+      },
+      {
+        "t": 0.688,
+        "pelvis_bob_y": 0.0093,
+        "left_leg_pitch_deg": 4.43,
+        "right_leg_pitch_deg": -4.43,
+        "weapon_recoil_z": -0.0
+      },
+      {
+        "t": 0.75,
+        "pelvis_bob_y": 0.0,
+        "left_leg_pitch_deg": 0.0,
+        "right_leg_pitch_deg": -0.0,
+        "weapon_recoil_z": -0.0
+      },
+      {
+        "t": 0.812,
+        "pelvis_bob_y": 0.0093,
+        "left_leg_pitch_deg": -4.43,
+        "right_leg_pitch_deg": 4.43,
+        "weapon_recoil_z": -0.03
+      },
+      {
+        "t": 0.875,
+        "pelvis_bob_y": 0.018,
+        "left_leg_pitch_deg": -8.55,
+        "right_leg_pitch_deg": 8.55,
+        "weapon_recoil_z": -0.052
+      },
+      {
+        "t": 0.938,
+        "pelvis_bob_y": 0.0255,
+        "left_leg_pitch_deg": -12.09,
+        "right_leg_pitch_deg": 12.09,
+        "weapon_recoil_z": -0.06
+      }
+    ]
+  }
+}

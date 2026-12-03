@@ -1,0 +1,24 @@
+{
+  "game": "WAFA",
+  "max_players": 30,
+  "rig_bones": 2000,
+  "full_weight_enforced": true,
+  "customizer_options": {
+    "primary_palettes": [
+      "CRIMSON_OBSIDIAN",
+      "TACTICAL_SLATE",
+      "DESERT_STEEL",
+      "NIGHT_OPS"
+    ],
+    "emblem_styles": [
+      "WAFA_CREST_RED",
+      "VANGUARD_CHEVRON",
+      "RECON_WING"
+    ],
+    "gear_weight_tiers": [
+      "ASSAULT_HEAVY",
+      "COMMANDER_FULL",
+      "BREACHER_MAX"
+    ]
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "game": "WAFA",
+  "orientation": "landscape",
+  "touch_controls": {
+    "left_joystick": {
+      "x_norm": 0.14,
+      "y_norm": 0.72,
+      "radius_dp": 68,
+      "sprint_lock_threshold": 0.88
+    },
+    "fire_button_left": {
+      "x_norm": 0.12,
+      "y_norm": 0.44,
+      "size_dp": 58
+    },
+    "fire_button_right": {
+      "x_norm": 0.86,
+      "y_norm": 0.68,
+      "size_dp": 72
+    },
+    "aim_ads_button": {
+      "x_norm": 0.9,
+      "y_norm": 0.44,
+      "size_dp": 56
+    },
+    "jump_button": {
+      "x_norm": 0.92,
+      "y_norm": 0.56,
+      "size_dp": 52
+    },
+    "crouch_button": {
+      "x_norm": 0.82,
+      "y_norm": 0.84,
+      "size_dp": 50
+    },
+    "reload_button": {
+      "x_norm": 0.75,
+      "y_norm": 0.84,
+      "size_dp": 48
+    },
+    "wardrobe_preview_gesture": {
+      "rotate_sensitivity": 1.35,
+      "zoom_min": 1.2,
+      "zoom_max": 3.4
+    }
+  },
+  "camera_tps": {
+    "fov_deg": 68.0,
+    "shoulder_offset": [
+      0.55,
+      1.55,
+      -2.65
+    ],
+    "ads_offset": [
+      0.35,
+      1.62,
+      -1.35
+    ]
+  }
+}

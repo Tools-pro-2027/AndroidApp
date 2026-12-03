@@ -1,0 +1,37 @@
+{
+  "package_name": "WAFA_Assets_Part23",
+  "version": "2.3.0-drift-fuel",
+  "game": "WAFA",
+  "description_ar": "مجسم عربة سريعة مطورة وبرميل وقود متفجر مع ملف الانجراف والمطاردة والانفجار.",
+  "dependencies": [
+    "WAFA_Assets_Part01",
+    "WAFA_Assets_Part02",
+    "WAFA_Assets_Part03",
+    "WAFA_Assets_Part04",
+    "WAFA_Assets_Part05",
+    "WAFA_Assets_Part06",
+    "WAFA_Assets_Part07",
+    "WAFA_Assets_Part08",
+    "WAFA_Assets_Part09",
+    "WAFA_Assets_Part10",
+    "WAFA_Assets_Part11",
+    "WAFA_Assets_Part12",
+    "WAFA_Assets_Part13",
+    "WAFA_Assets_Part14",
+    "WAFA_Assets_Part15",
+    "WAFA_Assets_Part16",
+    "WAFA_Assets_Part17",
+    "WAFA_Assets_Part18",
+    "WAFA_Assets_Part19",
+    "WAFA_Assets_Part20",
+    "WAFA_Assets_Part21",
+    "WAFA_Assets_Part22"
+  ],
+  "files": [
+    "Buggy_And_Fuel/WAFA_Vehicle_FastBuggyV2.glb",
+    "Buggy_And_Fuel/WAFA_Prop_FuelBarrel.glb",
+    "Vehicle_Drift/vehicle_chase_and_drift.json",
+    "Tools/build_part23_buggy_and_drift.py",
+    "README_AR.md"
+  ]
+}

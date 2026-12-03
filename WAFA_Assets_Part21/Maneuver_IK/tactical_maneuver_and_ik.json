@@ -1,0 +1,29 @@
+{
+  "game": "WAFA",
+  "maneuvers": {
+    "tactical_peek_right": {
+      "lean_angle_deg": 18.0,
+      "shoulder_shift_x": 0.24,
+      "duration_sec": 0.22
+    },
+    "tactical_peek_left": {
+      "lean_angle_deg": -18.0,
+      "shoulder_shift_x": -0.24,
+      "duration_sec": 0.22
+    },
+    "combat_slide": {
+      "crouch_height_scale": 0.52,
+      "forward_burst_m": 2.4,
+      "duration_sec": 0.45
+    },
+    "prone_stabilize": {
+      "height_scale": 0.25,
+      "recoil_reduction": 0.35,
+      "duration_sec": 0.35
+    }
+  },
+  "ik_foot_placement": {
+    "max_step_height_m": 0.45,
+    "slope_adapt_weight": 0.85
+  }
+}

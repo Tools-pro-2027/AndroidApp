@@ -1,0 +1,32 @@
+{
+  "game": "WAFA",
+  "max_players": 30,
+  "rig_bones": 2000,
+  "full_weight_enforced": true,
+  "wardrobe_sets": [
+    {
+      "id": "W32_CRIMSON_VANGUARD",
+      "name_ar": "طليعة القرمزي",
+      "rarity": "MYTHIC_WAFA",
+      "weight_class": "HEAVY"
+    },
+    {
+      "id": "W32_PHANTOM_RECON",
+      "name_ar": "استطلاع الشبح",
+      "rarity": "LEGENDARY_WAFA",
+      "weight_class": "MEDIUM_HEAVY"
+    },
+    {
+      "id": "W32_IRON_BASTION",
+      "name_ar": "حصن الحديد",
+      "rarity": "MYTHIC_WAFA",
+      "weight_class": "ULTRA_HEAVY"
+    },
+    {
+      "id": "W32_DUNE_WARDEN",
+      "name_ar": "حارس الكثبان",
+      "rarity": "EPIC_WAFA",
+      "weight_class": "MEDIUM"
+    }
+  ]
+}

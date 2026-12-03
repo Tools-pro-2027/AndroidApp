@@ -1,0 +1,9 @@
+{
+  "screen_reached": "MAIN_LOBBY",
+  "equipped_outfit": "Urban_Black",
+  "equipped_helmet": "WAFA_Wardrobe_CrimsonVisorHelmet",
+  "outside_p1_checked": true,
+  "hp_after_zone_tick": 94,
+  "match_outcome": "VICTORY",
+  "room_state": "FINISHED"
+}

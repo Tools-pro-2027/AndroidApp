@@ -1,0 +1,58 @@
+{
+  "game": "WAFA",
+  "part": "Part 06",
+  "intro_brand": {
+    "style": "dramatic_crimson_title_intro",
+    "primary_color": "#D90429",
+    "background": "#050506",
+    "duration_seconds": 3.5,
+    "skip_allowed_after_sec": 1.5
+  },
+  "vfx_presets": [
+    {
+      "id": "vfx_muzzle_flash",
+      "pool_size_android": 24,
+      "particle_limit": 45
+    },
+    {
+      "id": "vfx_bullet_impact",
+      "pool_size_android": 40,
+      "particle_limit": 30
+    },
+    {
+      "id": "vfx_vehicle_dust",
+      "pool_size_android": 12,
+      "particle_limit": 35
+    },
+    {
+      "id": "vfx_safe_zone_wall",
+      "pool_size_android": 1,
+      "shader_tier": "mobile_medium"
+    }
+  ],
+  "audio_channels": [
+    {
+      "bus": "master",
+      "max_polyphony_android": 24
+    },
+    {
+      "bus": "weapons",
+      "spatial_3d": true,
+      "max_hearing_radius_m": 260.0
+    },
+    {
+      "bus": "vehicles",
+      "spatial_3d": true,
+      "max_hearing_radius_m": 220.0
+    },
+    {
+      "bus": "footsteps_environment",
+      "spatial_3d": true,
+      "max_hearing_radius_m": 65.0
+    },
+    {
+      "bus": "ui_intro",
+      "spatial_3d": false
+    }
+  ]
+}

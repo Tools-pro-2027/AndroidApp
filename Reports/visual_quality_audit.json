@@ -1,0 +1,19 @@
+{
+  "game": "WAFA",
+  "part": "Part 14",
+  "generated_assets": [
+    {
+      "file": "Textures_2K/WAFA_AmbientOcclusion_2K.png",
+      "bytes": 1064581
+    },
+    {
+      "file": "HighPoly_GLB/WAFA_HighPoly_AssaultRifle.glb",
+      "bytes": 91112
+    },
+    {
+      "file": "HighPoly_GLB/WAFA_HighPoly_ReconSUV.glb",
+      "bytes": 59984
+    }
+  ],
+  "visual_gap_assessment_ar": "تمت إضافة إحداثيات UV وتقسيم أدق للمجسمات وخريطة Ambient Occlusion بدقة 2K؛ وللوصول لمستوى منافس حقيقي لألعاب الجوال الكبرى يلزم إضافة مجسمات بشخصيات ذات تفاصيل وجه/شعر/أطراف مفصلية، وخامات Normal/Roughness/Albedo متكاملة لكل أصل، وتجربة الرندر المباشر على شاشة الموبايل."
+}

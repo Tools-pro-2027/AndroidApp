@@ -1,0 +1,35 @@
+{
+  "game": "WAFA",
+  "suspension_clip": [
+    {
+      "t": 0.0,
+      "body_roll_deg": 0.0,
+      "body_pitch_deg": 0.0,
+      "wheel_spin_deg": 0.0
+    },
+    {
+      "t": 0.25,
+      "body_roll_deg": -4.2,
+      "body_pitch_deg": 2.1,
+      "wheel_spin_deg": 90.0
+    },
+    {
+      "t": 0.5,
+      "body_roll_deg": 0.0,
+      "body_pitch_deg": -1.4,
+      "wheel_spin_deg": 180.0
+    },
+    {
+      "t": 0.75,
+      "body_roll_deg": 4.2,
+      "body_pitch_deg": 2.1,
+      "wheel_spin_deg": 270.0
+    },
+    {
+      "t": 1.0,
+      "body_roll_deg": 0.0,
+      "body_pitch_deg": 0.0,
+      "wheel_spin_deg": 360.0
+    }
+  ]
+}

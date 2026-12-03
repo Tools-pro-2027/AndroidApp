@@ -1,0 +1,65 @@
+{
+  "game": "WAFA",
+  "max_players": 30,
+  "presets_count": 6,
+  "slots": [
+    "headgear",
+    "face_mask",
+    "top_jacket",
+    "tactical_vest",
+    "pants",
+    "boots",
+    "backpack",
+    "crimson_accent"
+  ],
+  "loadouts": [
+    {
+      "id": "WAFA_LOADOUT_01",
+      "name_ar": "قائد القرمزي",
+      "headgear": "TacticalHelmetV2",
+      "top_jacket": "CrimsonOpsJacket",
+      "tactical_vest": "HeavyPlateV3",
+      "backpack": "TacticalPackV2"
+    },
+    {
+      "id": "WAFA_LOADOUT_02",
+      "name_ar": "قناص الظل",
+      "headgear": "ReconHood",
+      "top_jacket": "GhillieSlate",
+      "tactical_vest": "LightRig",
+      "backpack": "SniperSling"
+    },
+    {
+      "id": "WAFA_LOADOUT_03",
+      "name_ar": "مقتحم الخطوط",
+      "headgear": "AssaultVisor",
+      "top_jacket": "BreacherArmor",
+      "tactical_vest": "HeavyPlateV3",
+      "backpack": "AmmoPack"
+    },
+    {
+      "id": "WAFA_LOADOUT_04",
+      "name_ar": "مسعف الميدان",
+      "headgear": "MedicCap",
+      "top_jacket": "FieldCoat",
+      "tactical_vest": "UtilityVest",
+      "backpack": "MedKitPack"
+    },
+    {
+      "id": "WAFA_LOADOUT_05",
+      "name_ar": "مستطلع السواحل",
+      "headgear": "MarineHelmet",
+      "top_jacket": "AmphibShell",
+      "tactical_vest": "FloatRig",
+      "backpack": "ReconPack"
+    },
+    {
+      "id": "WAFA_LOADOUT_06",
+      "name_ar": "نخبة الإنزال",
+      "headgear": "ParatrooperHelm",
+      "top_jacket": "JumpSuitV2",
+      "tactical_vest": "DropHarness",
+      "backpack": "ParachuteRig"
+    }
+  ]
+}

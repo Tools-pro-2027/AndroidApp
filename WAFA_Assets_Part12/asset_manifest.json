@@ -1,0 +1,27 @@
+{
+  "package_name": "WAFA_Assets_Part12",
+  "version": "1.2.0-beta",
+  "game": "WAFA",
+  "description_ar": "خامات 2K إضافية للصخور والرمال وخشونة الأقمشة التكتيكية مع مشغل دورة المباراة المحلية.",
+  "dependencies": [
+    "WAFA_Assets_Part01",
+    "WAFA_Assets_Part02",
+    "WAFA_Assets_Part03",
+    "WAFA_Assets_Part04",
+    "WAFA_Assets_Part05",
+    "WAFA_Assets_Part06",
+    "WAFA_Assets_Part07",
+    "WAFA_Assets_Part08",
+    "WAFA_Assets_Part09",
+    "WAFA_Assets_Part10",
+    "WAFA_Assets_Part11"
+  ],
+  "files": [
+    "Textures_2K/WAFA_Mountain_Rock_Albedo_2K.png",
+    "Textures_2K/WAFA_Beach_Sand_Albedo_2K.png",
+    "Textures_2K/WAFA_Tactical_Fabric_Roughness_2K.png",
+    "Gameplay_Loop/local_match_runner.py",
+    "Tools/generate_more_2k_textures.py",
+    "README_AR.md"
+  ]
+}

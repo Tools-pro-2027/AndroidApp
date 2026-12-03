@@ -1,0 +1,29 @@
+{
+  "package_name": "WAFA_Assets_Part11",
+  "version": "1.1.0-beta",
+  "game": "WAFA",
+  "description_ar": "خامات 2K (Albedo/Normal) للطرق والمباني العسكرية، مجسمات غابات وصخور وخوذة حمراء، ونظام واجهة القوائم والخزانة والشعار الافتتاحي.",
+  "dependencies": [
+    "WAFA_Assets_Part01",
+    "WAFA_Assets_Part02",
+    "WAFA_Assets_Part03",
+    "WAFA_Assets_Part04",
+    "WAFA_Assets_Part05",
+    "WAFA_Assets_Part06",
+    "WAFA_Assets_Part07",
+    "WAFA_Assets_Part08",
+    "WAFA_Assets_Part09",
+    "WAFA_Assets_Part10"
+  ],
+  "files": [
+    "Textures_2K/WAFA_Road_Asphalt_Albedo_2K.png",
+    "Textures_2K/WAFA_Road_Asphalt_Normal_2K.png",
+    "Textures_2K/WAFA_Military_Concrete_Albedo_2K.png",
+    "Environment_Models/WAFA_Env_PineTree.glb",
+    "Environment_Models/WAFA_Env_BoulderCluster.glb",
+    "Wardrobe_Models/WAFA_Wardrobe_CrimsonVisorHelmet.glb",
+    "Game_UI_Systems/wafa_ui_wardrobe_engine.py",
+    "Tools/build_high_detail_assets.py",
+    "README_AR.md"
+  ]
+}

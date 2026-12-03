@@ -1,0 +1,32 @@
+{
+  "package_name": "WAFA_Assets_Part18",
+  "version": "1.8.0-combat",
+  "game": "WAFA",
+  "description_ar": "مجسمات حاجز أكياس رمل وخوذة تكتيكية مطورة مع نظام حركة الكاميرا والتصويب والارتداد.",
+  "dependencies": [
+    "WAFA_Assets_Part01",
+    "WAFA_Assets_Part02",
+    "WAFA_Assets_Part03",
+    "WAFA_Assets_Part04",
+    "WAFA_Assets_Part05",
+    "WAFA_Assets_Part06",
+    "WAFA_Assets_Part07",
+    "WAFA_Assets_Part08",
+    "WAFA_Assets_Part09",
+    "WAFA_Assets_Part10",
+    "WAFA_Assets_Part11",
+    "WAFA_Assets_Part12",
+    "WAFA_Assets_Part13",
+    "WAFA_Assets_Part14",
+    "WAFA_Assets_Part15",
+    "WAFA_Assets_Part16",
+    "WAFA_Assets_Part17"
+  ],
+  "files": [
+    "Props_And_Gear/WAFA_Prop_BarricadeSandbag.glb",
+    "Props_And_Gear/WAFA_Gear_TacticalHelmetV2.glb",
+    "Combat_Motion/camera_aim_recoil_system.json",
+    "Tools/build_part18_combat_and_props.py",
+    "README_AR.md"
+  ]
+}

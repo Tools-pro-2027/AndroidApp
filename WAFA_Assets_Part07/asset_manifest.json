@@ -1,0 +1,21 @@
+{
+  "package_name": "WAFA_Assets_Part07",
+  "version": "0.7.0-alpha",
+  "game": "WAFA",
+  "description_ar": "أنظمة الشبكة المحلية عبر Wi-Fi Hotspot لـ 50 لاعبًا، منطق الفوز والخسارة، هيكل AndroidManifest الأفقي، وتقرير جاهزية الحزم.",
+  "dependencies": [
+    "WAFA_Assets_Part01",
+    "WAFA_Assets_Part02",
+    "WAFA_Assets_Part03",
+    "WAFA_Assets_Part04",
+    "WAFA_Assets_Part05",
+    "WAFA_Assets_Part06"
+  ],
+  "files": [
+    "Systems/lan_hotspot_netcode.py",
+    "Systems/match_state_machine.py",
+    "Android_App_Scaffold/app/src/main/AndroidManifest.xml",
+    "Tools/build_project_readiness_report.py",
+    "README_AR.md"
+  ]
+}

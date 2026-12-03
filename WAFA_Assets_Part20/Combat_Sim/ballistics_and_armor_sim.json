@@ -1,0 +1,39 @@
+{
+  "game": "WAFA",
+  "ballistics_sample": [
+    {
+      "step": 1,
+      "t_sec": 0.12,
+      "range_m": 16.79,
+      "drop_m": 0.457
+    },
+    {
+      "step": 2,
+      "t_sec": 0.24,
+      "range_m": 33.58,
+      "drop_m": 0.773
+    },
+    {
+      "step": 3,
+      "t_sec": 0.36,
+      "range_m": 50.38,
+      "drop_m": 0.947
+    },
+    {
+      "step": 4,
+      "t_sec": 0.48,
+      "range_m": 67.17,
+      "drop_m": 0.981
+    },
+    {
+      "step": 5,
+      "t_sec": 0.6,
+      "range_m": 83.96,
+      "drop_m": 0.873
+    }
+  ],
+  "armor_before": 50.0,
+  "armor_after": 31.1,
+  "hp_before": 100.0,
+  "hp_after": 76.9
+}

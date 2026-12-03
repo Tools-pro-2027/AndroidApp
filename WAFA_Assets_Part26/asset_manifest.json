@@ -1,0 +1,40 @@
+{
+  "package_name": "WAFA_Assets_Part26",
+  "version": "2.6.0-lmg-beacon",
+  "game": "WAFA",
+  "description_ar": "مجسم رشاش ثقيل مطور ومنارة اتصال تكتيكية مع ملف نيران القمع وحرارة السبطانة.",
+  "dependencies": [
+    "WAFA_Assets_Part01",
+    "WAFA_Assets_Part02",
+    "WAFA_Assets_Part03",
+    "WAFA_Assets_Part04",
+    "WAFA_Assets_Part05",
+    "WAFA_Assets_Part06",
+    "WAFA_Assets_Part07",
+    "WAFA_Assets_Part08",
+    "WAFA_Assets_Part09",
+    "WAFA_Assets_Part10",
+    "WAFA_Assets_Part11",
+    "WAFA_Assets_Part12",
+    "WAFA_Assets_Part13",
+    "WAFA_Assets_Part14",
+    "WAFA_Assets_Part15",
+    "WAFA_Assets_Part16",
+    "WAFA_Assets_Part17",
+    "WAFA_Assets_Part18",
+    "WAFA_Assets_Part19",
+    "WAFA_Assets_Part20",
+    "WAFA_Assets_Part21",
+    "WAFA_Assets_Part22",
+    "WAFA_Assets_Part23",
+    "WAFA_Assets_Part24",
+    "WAFA_Assets_Part25"
+  ],
+  "files": [
+    "LMG_And_Beacon/WAFA_Weapon_HeavyLMGV2.glb",
+    "LMG_And_Beacon/WAFA_Prop_CommsBeacon.glb",
+    "Suppression_Motion/close_quarters_and_suppression.json",
+    "Tools/build_part26_lmg_and_beacon.py",
+    "README_AR.md"
+  ]
+}

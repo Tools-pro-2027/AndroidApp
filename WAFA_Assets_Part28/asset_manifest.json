@@ -1,0 +1,42 @@
+{
+  "package_name": "WAFA_Assets_Part28",
+  "version": "2.8.0-heli-flare",
+  "game": "WAFA",
+  "description_ar": "مجسم مروحية تكتيكية وشعلة إشارة مع ملف حركة التحليق والإنزال الجوي.",
+  "dependencies": [
+    "WAFA_Assets_Part01",
+    "WAFA_Assets_Part02",
+    "WAFA_Assets_Part03",
+    "WAFA_Assets_Part04",
+    "WAFA_Assets_Part05",
+    "WAFA_Assets_Part06",
+    "WAFA_Assets_Part07",
+    "WAFA_Assets_Part08",
+    "WAFA_Assets_Part09",
+    "WAFA_Assets_Part10",
+    "WAFA_Assets_Part11",
+    "WAFA_Assets_Part12",
+    "WAFA_Assets_Part13",
+    "WAFA_Assets_Part14",
+    "WAFA_Assets_Part15",
+    "WAFA_Assets_Part16",
+    "WAFA_Assets_Part17",
+    "WAFA_Assets_Part18",
+    "WAFA_Assets_Part19",
+    "WAFA_Assets_Part20",
+    "WAFA_Assets_Part21",
+    "WAFA_Assets_Part22",
+    "WAFA_Assets_Part23",
+    "WAFA_Assets_Part24",
+    "WAFA_Assets_Part25",
+    "WAFA_Assets_Part26",
+    "WAFA_Assets_Part27"
+  ],
+  "files": [
+    "Heli_And_Flare/WAFA_Vehicle_TacticalHeliV2.glb",
+    "Heli_And_Flare/WAFA_Prop_FlareBeacon.glb",
+    "Air_Motion/airdrop_and_heli_motion.json",
+    "Tools/build_part28_heli_and_flare.py",
+    "README_AR.md"
+  ]
+}

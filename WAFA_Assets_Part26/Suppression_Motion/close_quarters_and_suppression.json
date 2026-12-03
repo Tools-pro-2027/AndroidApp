@@ -1,0 +1,13 @@
+{
+  "game": "WAFA",
+  "suppression_motion": {
+    "sustained_fire_shake_deg": 0.75,
+    "barrel_heat_buildup_per_shot": 0.022,
+    "spread_growth_rate": 1.18,
+    "bipod_stability_bonus": 0.45
+  },
+  "beacon_pulse": {
+    "pulse_interval_sec": 2.5,
+    "relay_range_m": 650.0
+  }
+}

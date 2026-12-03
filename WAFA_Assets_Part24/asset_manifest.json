@@ -1,0 +1,38 @@
+{
+  "package_name": "WAFA_Assets_Part24",
+  "version": "2.4.0-recon-optics",
+  "game": "WAFA",
+  "description_ar": "مجسم طائرة استطلاع مسيرة وصندوق ذخيرة مع ملف مسح الاستطلاع وتكبير المناظير.",
+  "dependencies": [
+    "WAFA_Assets_Part01",
+    "WAFA_Assets_Part02",
+    "WAFA_Assets_Part03",
+    "WAFA_Assets_Part04",
+    "WAFA_Assets_Part05",
+    "WAFA_Assets_Part06",
+    "WAFA_Assets_Part07",
+    "WAFA_Assets_Part08",
+    "WAFA_Assets_Part09",
+    "WAFA_Assets_Part10",
+    "WAFA_Assets_Part11",
+    "WAFA_Assets_Part12",
+    "WAFA_Assets_Part13",
+    "WAFA_Assets_Part14",
+    "WAFA_Assets_Part15",
+    "WAFA_Assets_Part16",
+    "WAFA_Assets_Part17",
+    "WAFA_Assets_Part18",
+    "WAFA_Assets_Part19",
+    "WAFA_Assets_Part20",
+    "WAFA_Assets_Part21",
+    "WAFA_Assets_Part22",
+    "WAFA_Assets_Part23"
+  ],
+  "files": [
+    "Drone_And_Ammo/WAFA_Gear_ReconDroneV2.glb",
+    "Drone_And_Ammo/WAFA_Prop_AmmoCache.glb",
+    "Recon_Optics/recon_scan_and_optics.json",
+    "Tools/build_part24_drone_and_ammo.py",
+    "README_AR.md"
+  ]
+}

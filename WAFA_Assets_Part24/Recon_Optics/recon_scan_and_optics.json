@@ -1,0 +1,14 @@
+{
+  "game": "WAFA",
+  "drone_flight": {
+    "cruise_speed_ms": 18.5,
+    "max_altitude_m": 85.0,
+    "scan_radius_m": 65.0,
+    "battery_life_sec": 45.0
+  },
+  "optics_zoom": {
+    "red_dot_fov_deg": 55.0,
+    "x4_scope_fov_deg": 24.0,
+    "x8_sniper_fov_deg": 12.0
+  }
+}

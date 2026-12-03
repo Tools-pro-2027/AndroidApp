@@ -1,0 +1,14 @@
+{
+  "game": "WAFA",
+  "match_capacity": {
+    "max_players": 30,
+    "mode_label": "MAX_30_PLAYERS_FULL_WEIGHT"
+  },
+  "bones_2000_full_power": {
+    "total_bones": 2000,
+    "force_full_2000_bones": true,
+    "weight_multiplier": 1.35,
+    "cloth_and_gear_inertia": 0.92,
+    "heavy_footstep_impulse": 1.28
+  }
+}

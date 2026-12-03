@@ -1,0 +1,28 @@
+{
+  "package_name": "WAFA_Assets_Part09",
+  "version": "0.9.0-alpha",
+  "game": "WAFA",
+  "description_ar": "مؤثرات صوتية WAV حقيقية وخامات Albedo/Roughness وهوية حمراء متوافقة مع شعار WAFA.",
+  "dependencies": [
+    "WAFA_Assets_Part01",
+    "WAFA_Assets_Part02",
+    "WAFA_Assets_Part03",
+    "WAFA_Assets_Part04",
+    "WAFA_Assets_Part05",
+    "WAFA_Assets_Part06",
+    "WAFA_Assets_Part07",
+    "WAFA_Assets_Part08"
+  ],
+  "files": [
+    "Audio/WAFA_SFX_AssaultRifle_Shot.wav",
+    "Audio/WAFA_SFX_SMG_Shot.wav",
+    "Audio/WAFA_SFX_Footstep_Terrain.wav",
+    "Audio/WAFA_SFX_Vehicle_EngineLoop.wav",
+    "Audio/WAFA_SFX_SafeZone_Pulse.wav",
+    "Textures/WAFA_Terrain_GrassRock_Albedo_512.png",
+    "Textures/WAFA_Terrain_GrassRock_Roughness_512.png",
+    "Textures/WAFA_Crimson_Brand_Glow_512.png",
+    "Tools/generate_real_audio_and_textures.py",
+    "README_AR.md"
+  ]
+}

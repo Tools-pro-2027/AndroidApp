@@ -1,0 +1,23 @@
+{
+  "package_name": "WAFA_Assets_Part08",
+  "version": "0.8.0-alpha",
+  "game": "WAFA",
+  "description_ar": "محاكاة مباراة 50 لاعبًا على الشبكة المحلية واختبار الحزم ومجسمات إضافية للغنائم والمعدات والأبراج.",
+  "dependencies": [
+    "WAFA_Assets_Part01",
+    "WAFA_Assets_Part02",
+    "WAFA_Assets_Part03",
+    "WAFA_Assets_Part04",
+    "WAFA_Assets_Part05",
+    "WAFA_Assets_Part06",
+    "WAFA_Assets_Part07"
+  ],
+  "files": [
+    "Wardrobe_Props/WAFA_Prop_LootCrate.glb",
+    "Wardrobe_Props/WAFA_Gear_TacticalScope.glb",
+    "Wardrobe_Props/WAFA_Prop_WatchtowerBeacon.glb",
+    "Tests/sim_50_players_hotspot.py",
+    "Tools/generate_wardrobe_and_map_props.py",
+    "README_AR.md"
+  ]
+}

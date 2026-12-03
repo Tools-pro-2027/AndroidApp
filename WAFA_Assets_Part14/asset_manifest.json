@@ -1,0 +1,28 @@
+{
+  "package_name": "WAFA_Assets_Part14",
+  "version": "1.4.0-beta",
+  "game": "WAFA",
+  "description_ar": "مجسمات ذات تفاصيل أدق مع إحداثيات UV وخريطة Ambient Occlusion بدقة 2K وتقرير تقييم الجودة البصرية.",
+  "dependencies": [
+    "WAFA_Assets_Part01",
+    "WAFA_Assets_Part02",
+    "WAFA_Assets_Part03",
+    "WAFA_Assets_Part04",
+    "WAFA_Assets_Part05",
+    "WAFA_Assets_Part06",
+    "WAFA_Assets_Part07",
+    "WAFA_Assets_Part08",
+    "WAFA_Assets_Part09",
+    "WAFA_Assets_Part10",
+    "WAFA_Assets_Part11",
+    "WAFA_Assets_Part12",
+    "WAFA_Assets_Part13"
+  ],
+  "files": [
+    "Textures_2K/WAFA_AmbientOcclusion_2K.png",
+    "HighPoly_GLB/WAFA_HighPoly_AssaultRifle.glb",
+    "HighPoly_GLB/WAFA_HighPoly_ReconSUV.glb",
+    "Tools/upgrade_mesh_detail.py",
+    "README_AR.md"
+  ]
+}

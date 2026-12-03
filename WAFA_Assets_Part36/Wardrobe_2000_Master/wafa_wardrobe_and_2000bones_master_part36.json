@@ -1,0 +1,12 @@
+{
+  "game": "WAFA",
+  "max_players": 30,
+  "rig_bones": 2000,
+  "full_weight_enforced": true,
+  "wardrobe_and_motion_sync": {
+    "total_characters_in_roster": 5,
+    "full_2000_bone_weight_active": true,
+    "crimson_brand_accent_ratio": 0.22,
+    "max_concurrent_combatants": 30
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "game": "WAFA",
+  "active_screen": "WARDROBE_3D",
+  "loadout": {
+    "character_sex": "female",
+    "outfit_id": "Urban_Black",
+    "helmet_id": "WAFA_Wardrobe_CrimsonVisorHelmet",
+    "backpack_id": "WAFA_Gear_CombatBackpack",
+    "vest_id": "WAFA_Gear_ArmorVest",
+    "primary_weapon_id": "WAFA_Weapon_AssaultRifle",
+    "secondary_weapon_id": "WAFA_Weapon_SMG",
+    "equipped_slots": {
+      "outfit": "Urban_Black",
+      "helmet": "WAFA_Wardrobe_CrimsonVisorHelmet"
+    }
+  }
+}
