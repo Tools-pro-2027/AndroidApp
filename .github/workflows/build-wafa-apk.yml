@@ -20,15 +20,16 @@ jobs:
       - name: Install build dependencies (Buildozer / Kivy)
         run: |
           sudo apt-get update
-          sudo apt-get install -y git zip unzip openjdk-17-jdk python3-pip autoconf libtool pkg-config zlib1g-dev libncurses5-dev libncursesw5-dev libtinfo5 cmake libffi-dev libssl-dev
-          pip install --upgrade pip cython==0.29.36 buildozer kivy
+          sudo apt-get install -y git zip unzip openjdk-17-jdk python3-pip python3-venv autoconf libtool pkg-config zlib1g-dev libncurses-dev libtinfo6 cmake libffi-dev libssl-dev
+          python -m venv .venv
+          .venv/bin/pip install --upgrade pip setuptools wheel cython==0.29.36 buildozer kivy
 
       - name: Initialize or prepare buildozer.spec
         run: |
           if [ ! -f buildozer.spec ]; then
-            buildozer init
+            .venv/bin/buildozer init
           fi
-          python - << 'PYEOF'
+          .venv/bin/python - << 'PYEOF'
           from pathlib import Path
           spec_path = Path("buildozer.spec")
           text = spec_path.read_text(encoding="utf-8")
@@ -46,7 +47,7 @@ jobs:
 
       - name: Build Android APK
         run: |
-          buildozer -v android debug
+          .venv/bin/buildozer -v android debug
 
       - name: Upload APK Artifact
         uses: actions/upload-artifact@v4
