@@ -1,0 +1,38 @@
+name: WAFA Build & Verify
+
+on:
+  push:
+    branches: [ "main" ]
+  workflow_dispatch:
+
+jobs:
+  verify-and-package:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Verify WAFA engine
+        run: |
+          PYTHONPATH="$PWD/WAFA_Game_Complete/Core:$PWD" python - << 'PYEOF'
+          from pathlib import Path
+          from wafa_game_engine import WAFAGameEngine, MAX_PLAYERS, RIG_BONES
+          engine = WAFAGameEngine(Path("."))
+          match = engine.spawn_match(player_count=MAX_PLAYERS, map_id="WAFA_MAP_ERANGEL_WIDE", grid_size="4x4")
+          print("MAX_PLAYERS:", MAX_PLAYERS, "RIG_BONES:", RIG_BONES, "SPAWNED:", len(match.get("players", [])))
+          PYEOF
+
+      - name: Package release zip
+        run: |
+          zip -r -q WAFA_Release_CI.zip WAFA_Game_Complete WAFA_Assets_* Reports -x "*__pycache__*" "*.pyc"
+
+      - name: Upload artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: wafa-build-artifact
+          path: WAFA_Release_CI.zip
