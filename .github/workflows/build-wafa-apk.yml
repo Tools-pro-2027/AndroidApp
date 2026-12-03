@@ -68,30 +68,33 @@ jobs:
           spec_path.write_text(text, encoding="utf-8")
           PYEOF
 
-      - name: Prepare Android SDK build-tools and accept licenses
+      - name: Prepare Android SDK, sdkmanager path, and build-tools
         run: |
           SDK_ROOT="$HOME/.buildozer/android/platform/android-sdk"
-          mkdir -p "$SDK_ROOT/cmdline-tools"
-          if [ ! -d "$SDK_ROOT/cmdline-tools/latest" ] && [ ! -x "$SDK_ROOT/tools/bin/sdkmanager" ]; then
+          mkdir -p "$SDK_ROOT/cmdline-tools" "$SDK_ROOT/tools/bin"
+
+          if [ ! -x "$SDK_ROOT/cmdline-tools/latest/bin/sdkmanager" ]; then
             CMDLINE_ZIP="/tmp/commandlinetools-linux.zip"
-            curl -sSL "https://dl.google.com/android/repository/commandlinetools-linux-11076708_latest.zip" -o "$CMDLINE_ZIP" || true
-            if [ -s "$CMDLINE_ZIP" ]; then
-              unzip -q "$CMDLINE_ZIP" -d "$SDK_ROOT/cmdline-tools"
-              if [ -d "$SDK_ROOT/cmdline-tools/cmdline-tools" ]; then
-                mv "$SDK_ROOT/cmdline-tools/cmdline-tools" "$SDK_ROOT/cmdline-tools/latest"
-              fi
+            curl -sSL "https://dl.google.com/android/repository/commandlinetools-linux-11076708_latest.zip" -o "$CMDLINE_ZIP"
+            unzip -q -o "$CMDLINE_ZIP" -d "$SDK_ROOT/cmdline-tools"
+            if [ -d "$SDK_ROOT/cmdline-tools/cmdline-tools" ]; then
+              rm -rf "$SDK_ROOT/cmdline-tools/latest"
+              mv "$SDK_ROOT/cmdline-tools/cmdline-tools" "$SDK_ROOT/cmdline-tools/latest"
             fi
           fi
-          SDKMANAGER=""
+
+          # Ensure legacy path tools/bin/sdkmanager exists and points to active sdkmanager
           if [ -x "$SDK_ROOT/cmdline-tools/latest/bin/sdkmanager" ]; then
-            SDKMANAGER="$SDK_ROOT/cmdline-tools/latest/bin/sdkmanager"
-          elif [ -x "$SDK_ROOT/tools/bin/sdkmanager" ]; then
-            SDKMANAGER="$SDK_ROOT/tools/bin/sdkmanager"
+            ln -sf "$SDK_ROOT/cmdline-tools/latest/bin/sdkmanager" "$SDK_ROOT/tools/bin/sdkmanager"
           fi
-          if [ -n "$SDKMANAGER" ]; then
+
+          SDKMANAGER="$SDK_ROOT/tools/bin/sdkmanager"
+          if [ -x "$SDKMANAGER" ]; then
             yes | "$SDKMANAGER" --sdk_root="$SDK_ROOT" --licenses || true
             yes | "$SDKMANAGER" --sdk_root="$SDK_ROOT" "platform-tools" "build-tools;33.0.2" "platforms;android-33" || true
           fi
+
+          ls -la "$SDK_ROOT/tools/bin/sdkmanager" "$SDK_ROOT/build-tools" || true
 
       - name: Build Android APK
         run: |
