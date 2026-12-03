@@ -28,7 +28,6 @@ jobs:
           printf "[install]\nuser = false\n" > .venv/pip.conf
           printf "[install]\nuser = false\n" > "$HOME/.config/pip/pip.conf"
 
-          # Wrap pip inside .venv so --user is stripped even if passed explicitly
           mv .venv/bin/pip .venv/bin/pip.real
           cat << 'WRAP' > .venv/bin/pip
           #!/usr/bin/env python3
@@ -60,11 +59,39 @@ jobs:
               "package.domain = org.test": "package.domain = org.wafa.game",
               "source.include_exts = py,png,jpg,kv,atlas": "source.include_exts = py,png,jpg,kv,atlas,json,glb",
               "# (list) Permissions": "android.permissions = INTERNET,ACCESS_NETWORK_STATE,WRITE_EXTERNAL_STORAGE,READ_EXTERNAL_STORAGE",
+              "# (bool) Indicate whether the Android SDK license should be accepted": "android.accept_sdk_license = True",
           }
           for old, new in replacements.items():
               text = text.replace(old, new)
+          if "android.accept_sdk_license = True" not in text:
+              text += "\nandroid.accept_sdk_license = True\n"
           spec_path.write_text(text, encoding="utf-8")
           PYEOF
+
+      - name: Prepare Android SDK build-tools and accept licenses
+        run: |
+          SDK_ROOT="$HOME/.buildozer/android/platform/android-sdk"
+          mkdir -p "$SDK_ROOT/cmdline-tools"
+          if [ ! -d "$SDK_ROOT/cmdline-tools/latest" ] && [ ! -x "$SDK_ROOT/tools/bin/sdkmanager" ]; then
+            CMDLINE_ZIP="/tmp/commandlinetools-linux.zip"
+            curl -sSL "https://dl.google.com/android/repository/commandlinetools-linux-11076708_latest.zip" -o "$CMDLINE_ZIP" || true
+            if [ -s "$CMDLINE_ZIP" ]; then
+              unzip -q "$CMDLINE_ZIP" -d "$SDK_ROOT/cmdline-tools"
+              if [ -d "$SDK_ROOT/cmdline-tools/cmdline-tools" ]; then
+                mv "$SDK_ROOT/cmdline-tools/cmdline-tools" "$SDK_ROOT/cmdline-tools/latest"
+              fi
+            fi
+          fi
+          SDKMANAGER=""
+          if [ -x "$SDK_ROOT/cmdline-tools/latest/bin/sdkmanager" ]; then
+            SDKMANAGER="$SDK_ROOT/cmdline-tools/latest/bin/sdkmanager"
+          elif [ -x "$SDK_ROOT/tools/bin/sdkmanager" ]; then
+            SDKMANAGER="$SDK_ROOT/tools/bin/sdkmanager"
+          fi
+          if [ -n "$SDKMANAGER" ]; then
+            yes | "$SDKMANAGER" --sdk_root="$SDK_ROOT" --licenses || true
+            yes | "$SDKMANAGER" --sdk_root="$SDK_ROOT" "platform-tools" "build-tools;33.0.2" "platforms;android-33" || true
+          fi
 
       - name: Build Android APK
         run: |
